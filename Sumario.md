@@ -4,7 +4,7 @@
 * Regras de Negócio
 * Mensagens do Sistema
 * Protótipos
-* Requisitos Não Funcionais
+* Requisitos Não [Funcionais](https://github.com/rodrigonoll/req-documentacao/wiki/documento_visao#user-content-3-definição-das-partes-interessadas<script>$(document).ready(function() { window.location.href='#foo';});</script>)
 
 # Especificação dos Casos de Uso
 
