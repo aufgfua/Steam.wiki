@@ -28,4 +28,4 @@ _Defina aqui questões de performance como o tempo de resposta, vazão de inform
 _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._
 
 * Códigos em Java devem obedecer às [convenções de codificações definidas pela Oracle](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html);
-* Para maior desacoplamento de funcionalidades, o sistema deve ser baseado em [arquitetura de microserviços](http://howtocookmicroservices.com/platform-conventions/), mantendo separados os serviços de pagamento, painel de usuário e gerenciamento de ofertas de venda. 
+* Para maior desacoplamento de funcionalidades, o sistema deve ser baseado em [arquitetura de microserviços](http://howtocookmicroservices.com/platform-conventions/), mantendo separados e independentes os serviços de pagamento, painel de usuário e gerenciamento de ofertas de venda. (Caso um caia, os outros devem seguir funcionando).
