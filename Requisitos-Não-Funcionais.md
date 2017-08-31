@@ -2,7 +2,10 @@
 
 ## Usabilidade
 
-Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização.
+_Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._
+
+* A plataforma está disponível em Português, Inglês e Espanhol;
+* Todas as páginas disponibilizadas pelo site seguem o layout [Creative](https://blackrockdigital.github.io/startbootstrap-creative/) do Bootstrap e apresentam o logo do sistema no canto superior esquerdo com tamanho 100px por 100px;
 
 ## Confiabilidade
 
