@@ -22,14 +22,14 @@
 
 ## Fluxos Alternativos
 
-### A1. Usuário Cancela a Compra
+## A1. Usuário Cancela a Compra
 
     A1.1. Após P2, o usuário recusa a compra do produto.
     A1.2. O sistema pede uma confirmação do cancelamento do pedido.
     A1.3. O usuário confirma o cancelamento.
     A1.4. O caso de uso se encerra.
 
-### A2. O usuário adiciona outro produto ao carrinho pré confirmação de compra
+## A2. O usuário adiciona outro produto ao carrinho pré confirmação de compra
 
     A2.1. Em qualquer momento durante P4-P10, o usuário seleciona adicionar outro produto ao carrinho.
     A2.2. O sistema informa que os dados já preenchidos terão que ser reinseridos. (RNG005, MSG002)
@@ -38,14 +38,14 @@
 
 ## Fluxos de Exceção
 
-### E1. Erro ao preencher dados de pagamento
+## E1. Erro ao preencher dados de pagamento
 
     E1.1. Após P9, o sistema identifica que um dos campos foi preenchido de forma inválida pelo usuário. (RNG006)
     E1.2. O sistema envia uma notificação para a tela do usuário. (MSG003)
     E1.3. O usuário confirma a notificação para reenvio de dados.
     E1.4. Retorna a P9.
 
-### E2. Erro no preenchimento do formulário de endereço
+## E2. Erro no preenchimento do formulário de endereço
 
     E2.1. Durante P4, o usuário informa seu CEP.
     E2.2. O sistema identifica que o CEP informado é internacional, ou seja, fora do Brasil.
