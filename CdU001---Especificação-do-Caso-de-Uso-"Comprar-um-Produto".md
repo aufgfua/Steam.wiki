@@ -15,7 +15,7 @@ Tipo: Abstrato
 * P3. O usuário solicita a compra do produto selecionado.
 * P4. O sistema requisita uma confirmação do usuário. ([RNG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011),[MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
 * P5. O usuário fornece seus dados para confirmação. (E001)
-* P6. O sistema apresenta os métodos de pagamento <CASO DE USO - [REALIZAR PAGAMENTO PENDENTE](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22)>. ([MSG013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg013))
+* P6. O sistema apresenta os métodos de pagamento ([REALIZAR PAGAMENTO PENDENTE](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22)). ([MSG013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg013))
 * P7. O usuário preenche o formulário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011),E002)
 * P8. O sistema valida os dados do formulário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012))
 * P9. O usuário confirma a compra. (AF001, AF002)
