@@ -18,7 +18,7 @@ Tipo: Concreto
 * P6. O sistema exibe formulário com informações de pagamento por cartão. ([RGN004](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn004), MSG002)
 * P7. O usuário preenche o formulário com informações pessoais e de sua conta.
 * P8. O sistema valida os dados do formulário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012), FE03)
-* P9. O sistema contata o sistema da operadora do cartão de crédito, passando os dados do cartão de crédito e o valor da transação, finalizando o pagamento. ([RGN006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn006), [FE01](#e01-dados-do-cartão-são-inválidos), FE02,MSG003)
+* P9. O sistema contata o sistema da operadora do cartão de crédito, passando os dados do cartão de crédito e o valor da transação, finalizando o pagamento. ([RGN006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn006), [FE01](#e01-dados-do-cartão-são-inválidos), [FE02](#e02-dinheiro-disponível-na-conta-do-usuário-não-é-suficiente),MSG003)
 * P10. O Caso de Uso se encerra.
 
 ## Fluxos Alternativos
