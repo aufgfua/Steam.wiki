@@ -1,1 +1,51 @@
-TEMP
+Caso de uso Realizar Pagamentos Pendentes
+Atores Primários: Usuário
+Atores Secundários: Não possui
+Resumo: Este Caso de Uso é responsável pelo gerenciamento dos pedidos solicitados, ou seja, aqui o usuário pode verificar o andamento da sua compra, solicitar boleto para realizar pagamento ou requisitar transferência direta pelo cartão de crédito.
+Tipo: Concreto
+
+FLUXO PRINCIPAL
+
+* P1. O usuário solicita ao sistema todos os dados relacionados a pagamentos pendentes. 
+* P2. O sistema apresenta os pedidos ainda não pagos. ([RGN001](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#user-content-rgn001))
+* P3. O usuário seleciona um pedido. (FA01)
+* P4. O sistema exibe informações da compra e apresenta opções de pagamento. (RGN002, RGN003)
+* P5. O usuário seleciona o método de pagamento poro Cartão de Crédito opção de pagamento pelo Cartão de Crédito. (FA02)
+* P6. O sistema exibe formulário com informações de pagamento por cartão. (RGN004, MSG002)
+* P7. O usuário preenche o formulário com informações pessoais e de sua conta.
+* P8. O sistema valida os dados do formulário. (RGN012, FE03)
+* P9. O sistema contata o sistema da operadora do cartão de crédito, passando os dados do cartão de crédito e o valor da transação, finalizando o pagamento. (RGN006, FE01, FE02,MSG003)
+* P10. O Caso de Uso se encerra.
+
+FLUXO ALTERNATIVO:
+
+A1. O USUÁRIO SOLICITA VERIFICAR ANDAMENTO DE UMA COMPRA JÁ REALIZADA
+A1.1 Em P3, o usuário seleciona um pedido com pagamento já realizado.
+A1.2 O sistema exibe detalhes da compra. (RGN007,MSG004)
+A1.3 O Caso de Uso se encerra.
+
+A2. O USUÁRIO SOLICITA PAGAMENTO POR BOLETO BANCÁRIO
+A2.1. Em P5, o usuário seleciona a forma de pagamento "Boleto Bancário".
+A2.2. O sistema exibe formulário para pagamento. (RGN008)
+A2.3. O Usuário fornece os dados pessoais
+A2.4. O Sistema valida dados fornecidos e apresenta PDF do Boleto solicitado (RNG009)
+A2.5. O caso de uso se encerra.
+
+FLUXO DE EXCEÇÃO
+
+E01. DADOS DO CARTÃO INVÁLIDOS
+E01.1 Em P9, dados da conta enviados pelo Usuário não são válidos
+E01.2 O Sistema exibe mensagem <MSG017> informando que o a senha inserida não está relacionada ao número do cartão.
+E01.3 Retorna ao passo P7.
+
+E02. DINHEIRO DISPONÍVEL NA CONTA DO USUÁRIO NÃO É SUFICIENTE
+E02.1 Em P9, o Sistema da operadora do cartão do usuário informa insuficiência de dinheiro do Usuário
+E02.2 O Sistema informa ao usuário mensagem de erro <MSG018>
+E02.3 O Caso de Uso se encerra.
+
+E03. DADOS INFORMADOS INCORRETAMENTE
+E03.1 Em P8 o usuário comete erros no preenchimento do formulário de compra
+E03.2 O Sistema exibe mensagem de erro <MSG019>
+E03.3 Volta ao passo P7.
+
+
