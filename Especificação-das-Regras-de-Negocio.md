@@ -38,7 +38,7 @@
  Após a confirmação da compra, o sistema envia uma notificação ao setor de venda (que organiza as chaves) para colocar o usuário na lista de recebimento da chave (ou do produto). Outra notificação é enviada ao email do usuário informando o status do pedido realizado. Os status de compra variam entre "Pagamento Não Realizado" e " Pagamento Feito com Sucesso". 
 
 ## RGN014.
- Ao cancelar a compra de um produto, um e-mail é enviado ao usuário informando produtos que são similares com a dinâmica proporcionada pelo produto que não foi comprado. Uma <MSG013> é exibida na tela, e uma notificação <MSG014> é exibida no canto superior direito da tela, logo abaixo do menu dropdown.
+ Ao cancelar a compra de um produto, um e-mail é enviado ao usuário informando produtos que são similares com a dinâmica proporcionada pelo produto que não foi comprado. Uma <[MSG013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg013)> é exibida na tela, e uma notificação <[MSG014](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg014)> é exibida no canto superior direito da tela, logo abaixo do menu dropdown.
  
 ## RGN015.
  O sistema informa por meio da <[MSG015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg015)> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
