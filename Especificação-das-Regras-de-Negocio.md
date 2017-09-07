@@ -24,3 +24,20 @@
 
 ## RGN009.
  Se o sistema validar os dados do formulário, exibirá a <MSG009> e o usuário pode prosseguir para o próximo passo, que permite imprimir o boleto com as informações do valor, data de vencimento, numero da agência e o código. Caso os não forem validados, aparecer-se-á a <MSG007> informando um erro no pagamento e ele será convocado a inserir novamente seus dados.
+
+## RGN010.
+ O sistema apresenta as informações do produto e armazena o número de vezes que o usuário selecionou o produto, ao selecionar duas vezes ou mais, o produto é mostrado na página inicial do sistema fixamente durante 1 semana. Juntamente as informações, a <MSG010> é exibida ao Usuário caso o estoque disponível do produto seja 100 ou menos. Caso o estoque disponível do produto seja vasto (101 ou mais), nenhuma mensagem do sistema é exibida.
+
+## RGN011.
+ O sistema solicita uma confirmação de senha do usuário toda vez que uma compra é solicitada ou cancelada. Também é requisitada a confirmação de senha quando o usuário decide retornar à loja durante a realização de compra. O usuário pode errar 5 vezes consecutivas sua senha, o que causará bloqueio de acesso temporário. O bloqueio de acesso pode ser desfeito após confirmação de identidade do usuário realizado por e-mail.
+
+## RGN012.
+ O sistema submete os dados preenchidos manualmente pelo usuário à uma avaliação para validação dos dados. No campo de "CEP", o usuário deve inserir um CEP nacional válido (11 caracteres). No campo de "Bandeira do Cartão", o usuário deve possuir um cartão na bandeira Visa, MasterCard ou AmericanExpress. O campo de Email deve possuir dois campos, um para inserir primeiramente e outro para verificação do e-mail, o mesmo se aplica ao campo de senha. O cartão de crédito deve possuir na data de validade um ano que seja superior ou igual ao atual. O campo de nome inserido deve ser idêntico ao presente no cartão de crédito.
+
+## RGN013.
+ Após a confirmação da compra, o sistema envia uma notificação ao setor de venda (que organiza as chaves) para colocar o usuário na lista de recebimento da chave (ou do produto). Outra notificação é enviada ao email do usuário informando o status do pedido realizado. Os status de compra variam entre "Pagamento Não Realizado" e " Pagamento Feito com Sucesso". 
+
+## RGN014.
+ Ao cancelar a compra de um produto, um e-mail é enviado ao usuário informando produtos que são similares com a dinâmica proporcionada pelo produto que não foi comprado. Uma <MSG013> é exibida na tela, e uma notificação <MSG014> é exibida no canto superior direito da tela, logo abaixo do menu dropdown.
+ 
+## RGN015 - O sistema informa por meio da <MSG015> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
