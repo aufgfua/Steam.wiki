@@ -51,11 +51,11 @@ Retornando à página principal e cancelando seu pedido... Um momento...
 
 ## MSG014.
  **Você pode se interessar por...**              
-Lista de produtos que possuem o mesmo gênero do último pedido realizado
+<Lista de produtos do mesmo gênero do último produto pedido pelo usuário é mostrada>
 
 ## MSG015.
  **Reenvio de dados...**              
-Os dados preenchidos até aqui serão guardados temporariamente para que você não tenha que refazer nada!
+Os dados preenchidos serão guardados temporariamente até o LogOff.
 
 ## MSG016.
  **Dado preenchido invalidamente...**              
@@ -63,12 +63,12 @@ O _nomeDoCampo_ preenchido é inválido! Insira sua senha de cadastro e tente no
 
 ## MSG017.
  **Senha do Cartão Inválida**              
-Senha do cartão inválida. Insira sua senha de usuário e preencha o campo novamente.
+Senha do cartão inválida! Insira sua senha de usuário e preencha o campo novamente.
 
 ## MSG018.
  **Dinheiro Insuficiente**              
-O senhor <USUÁRIO> não possui dinheiro suficiente para finalizar a compra
+O senhor não possui dinheiro suficiente para finalizar a compra.
 
 ## MSG019.
  **Erro de preenchimento**              
-O senhor <USUÁRIO> Inseriu algum campo incorretamente, tente novamente!
+O senhor inseriu um campo incorretamente. Reenvio do formulário deve ser realizado.
