@@ -33,18 +33,6 @@ O prazo do pagamento do boleto foi atingido. Seu pedido foi cancelado.
  **Dados Inseridos Aprovados**              
 Os dados inseridos foram aprovados com sucesso.
 
-## MSG017.
- **Senha do Cartão Inválida**              
-Senha do cartão inválida. Insira sua senha de usuário e preencha o campo novamente.
-
-## MSG018.
- **Dinheiro Insuficiente**              
-O senhor <USUÁRIO> não possui dinheiro suficiente para finalizar a compra
-
-## MSG019.
- **Erro de preenchimento**              
-O senhor <USUÁRIO> Inseriu algum campo incorretamente, tente novamente!
-
 ## MSG010.
  **Estoque Disponível!**              
 Há _estoqueDisponivelProduto_ chaves do _nomeDoProduto_! 
@@ -72,3 +60,15 @@ Os dados preenchidos até aqui serão guardados temporariamente para que você n
 ## MSG016.
  **Dado preenchido invalidamente...**              
 O _nomeDoCampo_ preenchido é inválido! Insira sua senha de cadastro e tente novamente...
+
+## MSG017.
+ **Senha do Cartão Inválida**              
+Senha do cartão inválida. Insira sua senha de usuário e preencha o campo novamente.
+
+## MSG018.
+ **Dinheiro Insuficiente**              
+O senhor <USUÁRIO> não possui dinheiro suficiente para finalizar a compra
+
+## MSG019.
+ **Erro de preenchimento**              
+O senhor <USUÁRIO> Inseriu algum campo incorretamente, tente novamente!
