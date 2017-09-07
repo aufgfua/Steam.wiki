@@ -27,7 +27,7 @@ Tipo: Abstrato
 ### A1. O usuário declina o processo de compra
 
 * A1.1. Em P9, o usuário recusa a confirmação de compra.
-* A1.2. O sistema requisita uma confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012), [IV007](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv007)
+* A1.2. O sistema requisita uma confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012), [IV007](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv007))
 * A1.3. O usuário fornece seus dados para confirmação.
 * A1.4. O sistema processa o cancelamento. ([RGN014](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn014), [MSG014](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg014), [MSG015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg015))
 * A1.5. O Caso de Uso se encerra.
