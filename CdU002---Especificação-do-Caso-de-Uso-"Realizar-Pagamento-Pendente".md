@@ -23,33 +23,38 @@ Tipo: Concreto
 
 ## Fluxos Alternativos
 
-### A1. O USUÁRIO SOLICITA VERIFICAR ANDAMENTO DE UMA COMPRA JÁ REALIZADA
-A1.1 Em P3, o usuário seleciona um pedido com pagamento já realizado.
-A1.2 O sistema exibe detalhes da compra. ([RGN007](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn007),MSG004)
-A1.3 O Caso de Uso se encerra.
+### A1. O Usuário solicita verificar o andamento de uma compra já realizada
 
-### A2. O USUÁRIO SOLICITA PAGAMENTO POR BOLETO BANCÁRIO
-A2.1. Em P5, o usuário seleciona a forma de pagamento "Boleto Bancário".
-A2.2. O sistema exibe formulário para pagamento. ([RGN008](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn008))
-A2.3. O Usuário fornece os dados pessoais
-A2.4. O Sistema valida dados fornecidos e apresenta PDF do Boleto solicitado ([RNG009](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn009))
-A2.5. O caso de uso se encerra.
+* A1.1 Em P3, o usuário seleciona um pedido com pagamento já realizado.
+* A1.2 O sistema exibe detalhes da compra. ([RGN007](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn007),MSG004)
+* A1.3 O Caso de Uso se encerra.
+
+### A2. O Usuário solicita pagamento por Boleto Bancário
+
+* A2.1. Em P5, o usuário seleciona a forma de pagamento "Boleto Bancário".
+* A2.2. O sistema exibe formulário para pagamento. ([RGN008](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn008))
+* A2.3. O Usuário fornece os dados pessoais
+* A2.4. O Sistema valida dados fornecidos e apresenta PDF do Boleto solicitado ([RNG009](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn009))
+* A2.5. O caso de uso se encerra.
 
 ## Fluxos de Exceção
 
 ### E01. Dados do cartão são inválidos
-E01.1 Em P9, dados da conta enviados pelo Usuário não são válidos
-E01.2 O Sistema exibe mensagem <MSG017> informando que o a senha inserida não está relacionada ao número do cartão.
-E01.3 Retorna ao passo P7.
+
+* E01.1 Em P9, dados da conta enviados pelo Usuário não são válidos
+* E01.2 O Sistema exibe mensagem <MSG017> informando que o a senha inserida não está relacionada ao número do cartão.
+* E01.3 Retorna ao passo P7.
 
 ### E02. Dinheiro disponível na conta do Usuário não é suficiente
-E02.1 Em P9, o Sistema da operadora do cartão do usuário informa insuficiência de dinheiro do Usuário
-E02.2 O Sistema informa ao usuário mensagem de erro <MSG018>
-E02.3 O Caso de Uso se encerra.
+
+* E02.1 Em P9, o Sistema da operadora do cartão do usuário informa insuficiência de dinheiro do Usuário
+* E02.2 O Sistema informa ao usuário mensagem de erro <MSG018>
+* E02.3 O Caso de Uso se encerra.
 
 ### E03. Dados informados incorretamente
-E03.1 Em P8 o usuário comete erros no preenchimento do formulário de compra
-E03.2 O Sistema exibe mensagem de erro <MSG019>
-E03.3 Volta ao passo P7.
+
+* E03.1 Em P8 o usuário comete erros no preenchimento do formulário de compra
+* E03.2 O Sistema exibe mensagem de erro <MSG019>
+* E03.3 Volta ao passo P7.
 
 
