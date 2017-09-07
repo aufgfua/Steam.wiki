@@ -17,6 +17,7 @@ Detalhes
 ![Detalhes](https://github.com/aufgfua/Steam/blob/master/Img/Detalhes.png)
 
 ## IV005
+Confirmacao
 ![Confirmacao](https://github.com/aufgfua/Steam/blob/master/Img/Confirmacao.png)
 
 ## IV006
