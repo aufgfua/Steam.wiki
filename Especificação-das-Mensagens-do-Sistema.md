@@ -32,3 +32,24 @@
 
 ## MSG019.
  <Título>Erro de preenchimento</Título><Conteúdo>O senhor <USUÁRIO> Inseriu algum campo incorretamente, tente novamente!</Conteúdo>
+
+## MSG010.
+ <Titulo>Estoque Disponível!</Titulo><Conteúdo>Há _estoqueDisponivelProduto_ chaves do _nomeDoProduto_! </Conteúdo>
+
+## MSG011.
+ <Titulo>Confirmar o declínio da compra</Titulo><Conteúdo>Tem certeza que deseja cancelar a compra do produto? [S / Enter] Sim [N] Não</Conteúdo>
+
+## MSG012.
+ <Titulo>Encaminhando para o setor de venda...</Titulo><Conteúdo>Você está sendo encaminhado para o processo de compra da Steam...</Conteúdo>
+
+## MSG013.
+ <Titulo>Processando seu cancelamento...</Titulo><Conteúdo>Retornando à página principal e cancelando seu pedido... Um momento...</Conteúdo>
+
+## MSG014.
+ <Titulo>Você pode se interessar por...</Titulo><Conteúdo>Lista de produtos que possuem o mesmo gênero do último pedido realizado</Conteúdo>
+
+## MSG015.
+ <Titulo>Reenvio de dados...</Titulo><Conteúdo>Os dados preenchidos até aqui serão guardados temporariamente para que você não tenha que refazer nada!</Conteúdo>
+
+## MSG016.
+ <Titulo>Dado preenchido invalidamente...</Titulo><Conteúdo>O _nomeDoCampo_ preenchido é inválido! Insira sua senha de cadastro e tente novamente...</Conteúdo>
