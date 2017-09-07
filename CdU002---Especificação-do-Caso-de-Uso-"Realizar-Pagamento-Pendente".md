@@ -14,7 +14,7 @@ Tipo: Concreto
 * P2. O sistema apresenta os pedidos ainda não pagos. ([RGN001](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn001))
 * P3. O usuário seleciona um pedido. ([FA01](#a1-o-usuário-solicita-verificar-o-andamento-de-uma-compra-já-realizada))
 * P4. O sistema exibe informações da compra e apresenta opções de pagamento. ([RGN002](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn002), [RGN003](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn003))
-* P5. O usuário seleciona o método de pagamento poro Cartão de Crédito opção de pagamento pelo Cartão de Crédito. (FA02)
+* P5. O usuário seleciona o método de pagamento poro Cartão de Crédito opção de pagamento pelo Cartão de Crédito. ([FA02](#a2-o-usuário-solicita-pagamento-por-boleto-bancário))
 * P6. O sistema exibe formulário com informações de pagamento por cartão. ([RGN004](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn004), MSG002)
 * P7. O usuário preenche o formulário com informações pessoais e de sua conta.
 * P8. O sistema valida os dados do formulário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012), FE03)
