@@ -34,11 +34,11 @@ O prazo do pagamento do boleto foi atingido. Seu pedido foi cancelado.
 Os dados inseridos foram aprovados com sucesso.
 
 ## MSG017.
- **Senha do Cartão Inválida **              
+ **Senha do Cartão Inválida**              
 Senha do cartão inválida. Insira sua senha de usuário e preencha o campo novamente.
 
 ## MSG018.
- **Dinheiro Insuficiente **              
+ **Dinheiro Insuficiente**              
 O senhor <USUÁRIO> não possui dinheiro suficiente para finalizar a compra
 
 ## MSG019.
