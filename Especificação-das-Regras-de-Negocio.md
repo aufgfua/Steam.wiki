@@ -14,7 +14,7 @@
  Este formulário deve possuir o CPF, agência bancária, número do cartão de crédito, a senha e o código do cartão junto com a sua sigla.  
 
 ## RGN006.
- O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. Já a transação deve ser paga através da moeda nacional brasileira, caso contrário, o Sistema notifica o usuário com a <MSG006> alertando o erro.
+ O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. Já a transação deve ser paga através da moeda nacional brasileira, caso contrário, o Sistema notifica o usuário com a <[MSG006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg006)> alertando o erro.
 
 ## RGN007.
  O sistema exibe o nome do produto junto com seu preço, a data em que o jogo estará disponível, a empresa desenvolvedora e publicadora.
@@ -23,10 +23,10 @@
  No método de pagamento por boleto bancário, o sistema concede uma data limite para o usuário pagar seu produto. O formulário deve solicitar o Nome Completo, CPF e CEP do usuário.
 
 ## RGN009.
- Se o sistema validar os dados do formulário, exibirá a <MSG009> e o usuário pode prosseguir para o próximo passo, que permite imprimir o boleto com as informações do valor, data de vencimento, numero da agência e o código. Caso os não forem validados, aparecer-se-á a <MSG007> informando um erro no pagamento e ele será convocado a inserir novamente seus dados.
+ Se o sistema validar os dados do formulário, exibirá a <MSG009> e o usuário pode prosseguir para o próximo passo, que permite imprimir o boleto com as informações do valor, data de vencimento, numero da agência e o código. Caso os não forem validados, aparecer-se-á a <[MSG007](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg007)> informando um erro no pagamento e ele será convocado a inserir novamente seus dados.
 
 ## RGN010.
- O sistema apresenta as informações do produto e armazena o número de vezes que o usuário selecionou o produto, ao selecionar duas vezes ou mais, o produto é mostrado na página inicial do sistema fixamente durante 1 semana. Juntamente as informações, a <MSG010> é exibida ao Usuário caso o estoque disponível do produto seja 100 ou menos. Caso o estoque disponível do produto seja vasto (101 ou mais), nenhuma mensagem do sistema é exibida.
+ O sistema apresenta as informações do produto e armazena o número de vezes que o usuário selecionou o produto, ao selecionar duas vezes ou mais, o produto é mostrado na página inicial do sistema fixamente durante 1 semana. Juntamente as informações, a <[MSG010](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg002)> é exibida ao Usuário caso o estoque disponível do produto seja 100 ou menos. Caso o estoque disponível do produto seja vasto (101 ou mais), nenhuma mensagem do sistema é exibida.
 
 ## RGN011.
  O sistema solicita uma confirmação de senha do usuário toda vez que uma compra é solicitada ou cancelada. Também é requisitada a confirmação de senha quando o usuário decide retornar à loja durante a realização de compra. O usuário pode errar 5 vezes consecutivas sua senha, o que causará bloqueio de acesso temporário. O bloqueio de acesso pode ser desfeito após confirmação de identidade do usuário realizado por e-mail.
@@ -41,4 +41,4 @@
  Ao cancelar a compra de um produto, um e-mail é enviado ao usuário informando produtos que são similares com a dinâmica proporcionada pelo produto que não foi comprado. Uma <MSG013> é exibida na tela, e uma notificação <MSG014> é exibida no canto superior direito da tela, logo abaixo do menu dropdown.
  
 ## RGN015.
- O sistema informa por meio da <MSG015> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
+ O sistema informa por meio da <[MSG015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg015)> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
