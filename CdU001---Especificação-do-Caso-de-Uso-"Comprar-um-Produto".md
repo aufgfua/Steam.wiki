@@ -35,7 +35,7 @@ Tipo: Abstrato
 ### A2. O usuário seleciona retornar a loja após confirmar a compra
 
 * A2.1. Após P8, o usuário seleciona retornar à loja.
-* A2.2. O sistema requisita uma confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [RGN015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn015), [MSG016](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg016), [IV007]((https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv007))
+* A2.2. O sistema requisita uma confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [RGN015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn015), [MSG016](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg016), [IV007](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv007))
 * A2.3. O usuário fornece seus dados para confirmação.
 * A2.4. Retorna a P1.
 
