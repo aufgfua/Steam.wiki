@@ -14,7 +14,7 @@
  Este formulário deve possuir o CPF, agência bancária, número do cartão de crédito, a senha e o código do cartão junto com a sua sigla.  
 
 ## RGN006.
- O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento, os dados do cartão de crédito são: número do cartão, senha e o código do cartão junto com a sua sigla. Já a transação deve ser paga através da moeda nacional brasileira, caso contrário, o Sistema notifica o usuário com a <MSG006> alertando o erro.
+ O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. Já a transação deve ser paga através da moeda nacional brasileira, caso contrário, o Sistema notifica o usuário com a <MSG006> alertando o erro.
 
 ## RGN007.
  O sistema exibe o nome do produto junto com seu preço, a data em que o jogo estará disponível, a empresa desenvolvedora e publicadora.
