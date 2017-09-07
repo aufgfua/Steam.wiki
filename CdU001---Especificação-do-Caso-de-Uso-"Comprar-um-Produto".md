@@ -40,13 +40,13 @@ Tipo: Abstrato
 
 ## Fluxos de Exceções
 
-### E1. O USUÁRIO TEM BLOQUEIO DE ACESSO TEMPORÁRIO DA CONTA
+### E1. O Usuário tem bloqueio de acesso temporário na conta
 
 * E1.1. Em P5 ou P7, o usuário preenche a confirmação do usuário erroneamente por cinco vezes consecutivas.
 * E1.2. O sistema bloqueia temporariamente o acesso do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011))
 * E1.3. O Caso de Uso se encerra.
 
-### E2. ERRO AO PREENCHER DADOS DE PAGAMENTO
+### E2. Erro ao preencher dados de pagamento
 
 * E2.1. Após P7, o sistema identifica que um dos campos foi preenchido invalidamente pelo usuário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012))
 * E2.2. O sistema envia uma notificação para a tela do usuário e requisita uma confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011),[MSG017](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg017))
