@@ -3,7 +3,8 @@
 ## MSG002.
  <Título>Preencha seus Dados</Título><Conteúdo>Preencha os dados do seu cartão no formulário abaixo.</Conteúdo>
 
-## MSG003. <Título>Pagamento Aprovado</Título><Conteúdo>Seu pagamento foi aprovado com sucesso.</Conteúdo>
+## MSG003.
+ <Título>Pagamento Aprovado</Título><Conteúdo>Seu pagamento foi aprovado com sucesso.</Conteúdo>
 
 ## MSG004.
  <Título>Detalhes da Compra</Título><Conteúdo>Detalhes da compra abaixo.</Conteúdo>
