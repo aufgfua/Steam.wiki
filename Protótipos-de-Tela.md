@@ -17,10 +17,14 @@ Detalhes
 ![Detalhes](https://github.com/aufgfua/Steam/blob/master/Img/Detalhes.png)
 
 ## IV005
-Confirmacao
+Confirmação
 ![Confirmacao](https://github.com/aufgfua/Steam/blob/master/Img/Confirmacao.png)
 
 ## IV006
 Lista
 ![Lista](https://github.com/aufgfua/Steam/blob/master/Img/Lista.png)
+
+## IV007
+Confirmar Senha
+![Confirmar](https://github.com/aufgfua/Steam/blob/master/Img/Confirmar.png)
 
