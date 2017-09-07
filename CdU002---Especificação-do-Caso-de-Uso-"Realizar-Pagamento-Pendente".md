@@ -18,7 +18,7 @@ Tipo: Concreto
 * P6. O sistema exibe um formulário para ser preenchido pelo usuário. ([RGN004](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn004), [MSG002](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg002))
 * P7. O usuário preenche o formulário com as informações pessoais e do cartão.
 * P8. O sistema valida os dados do formulário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012), [FE03](#e03-dados-informados-incorretamente))
-* P9. O sistema contata o sistema da operadora do cartão de crédito, passando os dados do cartão de crédito e o valor da transação, finalizando o pagamento. ([RGN006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn006), [FE01](#e01-dados-do-cartão-são-inválidos), [FE02](#e02-dinheiro-disponível-na-conta-do-usuário-não-é-suficiente),[MSG003](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg003))
+* P9. O sistema contata o sistema da operadora do cartão de crédito, passando os dados do cartão de crédito e o valor da transação, finalizando o pagamento. ([RGN006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn006), [FE01](#e01-dados-do-cartão-são-inválidos), [FE02](#e02-dinheiro-disponível-na-conta-do-usuário-não-é-suficiente), [MSG003](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg003))
 * P10. O Caso de Uso se encerra.
 
 ## Fluxos Alternativos de Eventos
@@ -26,7 +26,7 @@ Tipo: Concreto
 ### A1. O Usuário solicita verificar o andamento de uma compra já realizada
 
 * A1.1 Em P3, o usuário seleciona um pedido com pagamento já realizado.
-* A1.2 O sistema exibe detalhes da compra. ([RGN007](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn007),[MSG004](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg004))
+* A1.2 O sistema exibe detalhes da compra. ([RGN007](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn007), [MSG004](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg004))
 * A1.3 O Caso de Uso se encerra.
 
 ### A2. O Usuário solicita pagamento por Boleto Bancário
@@ -34,7 +34,7 @@ Tipo: Concreto
 * A2.1. Em P5, o usuário seleciona o método de pagamento por "Boleto Bancário".
 * A2.2. O sistema exibe o formulário para ser preenchido. ([RGN008](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn008))
 * A2.3. O usuário fornece os dados pessoais.
-* A2.4. O sistema valida dados fornecidos e apresenta PDF do Boleto solicitado ([RNG009](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn009))
+* A2.4. O sistema valida dados fornecidos e apresenta PDF do Boleto solicitado. ([RNG009](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn009))
 * A2.5. O Caso de Uso se encerra.
 
 ## Fluxos de Exceção
@@ -42,13 +42,13 @@ Tipo: Concreto
 ### E1. Dado preenchido invalidamente (senha do cartão)
 
 * E1.1 Em P9, o sistema identifica um dos dados enviados como inválido.
-* E1.2 O sistema exibe uma mensagem <[MSG017](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg017)> notificando o usuário sobre o campo preenchido invalidamente.
+* E1.2 O sistema exibe uma mensagem, notificando o usuário sobre o campo preenchido invalidamente. ([MSG017](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg017))
 * E1.3 Retorna a P7.
 
 ### E2. Dinheiro disponível na conta (wallet) do Usuário não é suficiente
 
 * E2.1 Em P9, a operadora do cartão do usuário informa insuficiência de dinheiro na conta.
-* E2.2 O Sistema informa ao usuário mensagem de erro <[MSG018](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg018)>
+* E2.2 O sistema informa ao usuário mensagem de erro. ([MSG018](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg018))
 * E2.3 O Caso de Uso se encerra.
 
 ### E3. Dados informados incorretamente
