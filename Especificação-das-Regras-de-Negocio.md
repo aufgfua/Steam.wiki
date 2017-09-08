@@ -68,3 +68,26 @@ No de nome "Vídeos", estão disponíveis as opções de filtros de "Tipo" e "G�
 
 ## RGN019:
  O sistema apresenta uma mensagem de erro quando o usuário seleciona um produto para ser comprado mas não possui a idade necessária. A mensagem desaparece em 5 segundos, seguido de um envio automático do usuário a tela inicial.
+
+## RGN020
+O Sistema exibe uma tela com 4 caixas de texto preenchidas à esquerda, a imagem de capa do jogo à direita e um botão para prosseguir na parte inferior central da tela.
+
+Nas caixas de texto são apresentados, respectivamente, o Nome do Jogo, Preço Total, Previsão de Entrega e Estado do Pagamento.
+
+Na caixa de texto do Preço Total, o valor deve ser mostrado em R$, a previsão de entrega deve ser em formato "DD/MM/YYYY" e o estado do pagamento poder ser ou "Em Aberto" ou "Finalizado"
+
+## RGN021
+O Sistema bloqueia o acesso à conta do Usuário, encaminhando e-mail de desbloqueio ao Usuário.
+
+Na tela, é exibida uma mensagem que informa o Usuário do bloqueio e o avisa da necessidade da confirmação de sua identidade através do e-mail.
+
+A mensagem é dada em uma caixa de texto centralizada na tela. Abaixo do texto está localizado um botão para prosseguir com os passos do Caso de Uso em questão.
+
+## RGN022
+Na tela, é exibida uma mensagem que informa o Usuário que ele errou sua senha enquanto a preenchia. 
+
+A mensagem é dada em forma de texto centralizado na tela. 
+
+Abaixo da mesma está localizado um botão para prosseguir entre os passos do Caso de Uso em questão.
+
+
