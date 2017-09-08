@@ -16,25 +16,9 @@ Seu pagamento foi aprovado com sucesso.
  **Detalhes da Compra**              
 Detalhes da compra abaixo.
 
-## MSG005.
- **Dados Inseridos**              
-Dados inseridos corretamente.
-
-## MSG006.
- **Erro de Inserção dos Dados Pessoais**               
-Erro na inserção dos dados pessoais. Por favor, preencha os dados novamente.
-
 ## MSG007.
  **Erro de Inserção do Cartão de Crédito**              
 Erro na inserção das informações do Usuário para a impressão do Boleto Bancário Por favor, preencha os dados novamente.
-
-## MSG008.
- **Prazo Encerrado**              
-O prazo do pagamento do boleto foi atingido. Seu pedido foi cancelado.
-
-## MSG009.
- **Dados Inseridos Aprovados**              
-Os dados inseridos foram aprovados com sucesso.
 
 ## MSG010.
  **Estoque Disponível!**              
@@ -55,10 +39,6 @@ Retornando à página principal e cancelando seu pedido... Um momento...
 ## MSG015.
  **Dados Guardados**              
 Seus dados preenchidos serão guardados até que um logoff seja feito.
-
-## MSG016.
- **Dado preenchido invalidamente...**              
-O _nomeDoCampo_ preenchido é inválido! Insira sua senha de cadastro e tente novamente...
 
 ## MSG017.
  **Senha do Cartão Inválida**              
