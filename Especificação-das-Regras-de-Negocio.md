@@ -102,4 +102,9 @@ Se o usuário não possuir dinheiro suficiente para a compra do produto desejado
 ## RNG026. 
 Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
 
+## RNG027. 
+Para o usuário cancelar uma compra, ele deve inserir uma senha e confirma-la, pois só assim a compra do produto será cancelada. 
+
+## RNG028. 
+Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
 
