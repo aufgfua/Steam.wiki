@@ -11,7 +11,7 @@ Tipo: Concreto
 ## Fluxo Principal de Eventos
 
 * P1. O usuário solicita ao sistema todos os dados relacionados a pagamentos pendentes. 
-* P2. O sistema apresenta os pedidos ainda não pagos. ([RGN001](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn001))
+* P2. O sistema apresenta os pedidos ainda não pagos. ([RGN001](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn001), [IV013](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv013), [RGN028](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn028))
 * P3. O usuário seleciona um pedido. ([FA01](#a1-o-usuário-solicita-verificar-o-andamento-de-uma-compra-já-realizada))
 * P4. O sistema exibe informações da compra e apresenta opções de pagamento. ([RGN002](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn002), [RGN003](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn003), [RGN018](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn018), [IV004](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv004))
 * P5. O usuário seleciona o método de pagamento por Cartão de Crédito. ([FA02](#a2-o-usuário-solicita-pagamento-por-boleto-bancário))
