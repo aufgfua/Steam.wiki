@@ -15,9 +15,9 @@ Tipo: Concreto
 * P3. O usuário seleciona o produto desejado.
 * P4. O sistema apresenta as informações relacionadas ao produto selecionado. ([RGN010](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn010), [MSG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg011), [IV003](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv003))
 * P5. O usuário solicita a compra do produto selecionado.
-* P6. O sistema requisita uma confirmação do usuário. ([RNG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011),[MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
+* P6. O sistema requisita uma confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [RGN014](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn014), [MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
 * P7. O usuário fornece seus dados para confirmação. ([FA001](#a1-o-usuário-declina-o-processo-de-compra))
-* P8. O sistema valida os dados informados pelo usuário. ([FE001](#e1-o-usuário-tem-bloqueio-de-acesso-temporário-na-conta))
+* P8. O sistema valida os dados informados pelo usuário. (([FE001]#e1-o-usuário-não-pode-visualizar-o-produto)), [FE002](#e2-o-usuário-tem-bloqueio-de-acesso-temporário-na-conta))
 * P9. O usuário solicita realização do pagamento <[REALIZAR PAGAMENTO PENDENTE](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22)>. ([MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
 * P10. O sistema atualiza a lista de pedidos realizados do usuário, informando o status da última compra feita. ([RGN013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn013), [IV005](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv005))
 * P11. O Caso de Uso se encerra.
@@ -40,10 +40,13 @@ Tipo: Concreto
 
 ## Fluxos de Exceções
 
-### E1. O Usuário tem bloqueio de acesso temporário na conta
+### E1. O usuário não pode visualizar o produto
+* E1.1. Em P8, o usuário insere uma data de nascimento menor que a solicitada pelo produto.
+* E1.2. O sistema envia uma mensagem de erro.
+* E1.3. Retorna a P1.
 
-* E1.1. Em P8, o sistema bloqueia temporariamente o acesso à conta pelo usuário.
-* E1.2. O sistema bloqueia temporariamente o acesso do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011))
-* E1.3. O Caso de Uso se encerra.
+### E2. O usuário tem bloqueio de acesso temporário na conta
 
-### E2. 
+* E2.1. Em P8, o sistema bloqueia temporariamente o acesso à conta pelo usuário.
+* E2.2. O sistema bloqueia temporariamente o acesso do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011))
+* E2.3. O Caso de Uso se encerra.
