@@ -42,13 +42,13 @@ Tipo: Concreto
 ### E1. Dado preenchido invalidamente (senha do cartão)
 
 * E1.1 Em P9, o sistema identifica um dos dados enviados como inválido.
-* E1.2 O sistema exibe uma mensagem, notificando o usuário sobre o campo preenchido invalidamente. ([MSG017](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg017), [IV011](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv011))
+* E1.2 O sistema exibe uma mensagem, notificando o usuário sobre o campo preenchido invalidamente. ([MSG017](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg017), [IV009](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv09))
 * E1.3 Retorna a P7.
 
 ### E2. Dinheiro disponível na conta (wallet) do Usuário não é suficiente
 
 * E2.1 Em P9, a operadora do cartão do usuário informa insuficiência de dinheiro na conta.
-* E2.2 O sistema informa ao usuário mensagem de erro. ([MSG018](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg018), [IV009](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv009))
+* E2.2 O sistema informa ao usuário mensagem de erro. ([MSG018](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg018), [IV012](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv012))
 * E2.3 O Caso de Uso se encerra.
 
 
