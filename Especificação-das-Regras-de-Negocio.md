@@ -44,18 +44,27 @@
  O sistema informa por meio da <[MSG015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg015)> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
 
 ## RGN016.
-O Sistema apresenta uma tela com as imagens dos últimos jogos lançados ainda não comprados, organizados por data de lançamento decrescente. Abaixo de cada imagem de login, estão disponíveis botões de nome "Compra" onde, ao serem acionados, iniciam o caso de uso de [Comprar um Produto](https://github.com/aufgfua/Steam/wiki/CdU001---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-um-Produto%22), objetivando a compra do produto escolhido.
+ O Sistema apresenta uma tela com as imagens dos últimos jogos lançados ainda não comprados, organizados por data de lançamento decrescente. Abaixo de cada imagem de login, estão disponíveis botões de nome "Compra" onde, ao serem acionados, iniciam o caso de uso de [Comprar um Produto](https://github.com/aufgfua/Steam/wiki/CdU001---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-um-Produto%22), objetivando a compra do produto escolhido.
 
-Na parte superior da tela, ainda a mesma onde o Sistema expõe últimos jogos lançados, estão disponíveis diversos botões de Dropdown.
+ Na parte superior da tela, ainda a mesma onde o Sistema expõe últimos jogos lançados, estão disponíveis diversos botões de Dropdown.
 
-No Dropdown de nome "Sua Loja", estão disponíveis as opções de "Página Inicial da Loja", "Visualizados Recentemente" e "Recentemente Atualizados".
+ No Dropdown de nome "Sua Loja", estão disponíveis as opções de "Página Inicial da Loja", "Visualizados Recentemente" e "Recentemente Atualizados".
 
-No de nome "Jogos", estão disponíveis as opções de "Aventura", "Ação", "Casual", "Corridas" e "Esportes"
+ No de nome "Jogos", estão disponíveis as opções de "Aventura", "Ação", "Casual", "Corridas" e "Esportes"
 No de nome "Software", estão disponíveis as opções de "Animação e Modelação", "Desenvolvimento de Jogos", "Produção de Vídeo" e "Produção de Áudio".
 
-No de nome "Hardware", estão disponíveis as opções de "HTC Vive", "Playstation Movie" e "XBox Microsoft Kinect"
+ No de nome "Hardware", estão disponíveis as opções de "HTC Vive", "Playstation Movie" e "XBox Microsoft Kinect"
 No de nome "Vídeos", estão disponíveis as opções de filtros de "Tipo" e "Gênero". Em "Tipo", estão disponíveis sub-opções de "Filmes", "Episódicos", "Documentários", "Tutorial" e "Gameplay". Em "Gênero", estão disponíveis sub-opções de "Ação", "Aventura", "Anime", "Comédia" e "Desenho".
 
-Notícias é um botão fixo que, ao ser clicado, abre uma aba descrevendo as ultimas atualizações da Steam e dos jogos disponibilizados pela mesma.
+ Notícias é um botão fixo que, ao ser clicado, abre uma aba descrevendo as ultimas atualizações da Steam e dos jogos disponibilizados pela mesma.
 
-Cada opção dos botões de dropdown é um link de direcionamento para a página específica do mesmo.
+ Cada opção dos botões de dropdown é um link de direcionamento para a página específica do mesmo.
+
+## RGN016.
+ O sistema apresenta uma página informando brevemente uma sinopse do jogo. Em cima e à direita da TextLabel que fica a sinopse, há imagens mostrando screenshots de dentro do jogo, oferecendo ao usuário uma melhor ideia do que se passa durante gameplay. Abaixo da descrição está o botão de comprar e, abaixo deste, o preço do produto. O título do produto encontra-se abaixo da Label maior que mostra as imagens, no mesmo nível do botão comprar.
+
+## RGN017.
+ O sistema abre uma página que divide-se em basicamente duas Labels. Na Label da esquerda há os detalhes do pagamento (preço total do pedido, escolha do número de parcelas possíveis), nome completo do usuário, a forma de pagamento (boleto bancário ou cartão de crédito) e o endereço (CEP) para recebimento da chave do produto. Na Label da direita, há uma lista contendo o nome dos produtos que foram selecionados para compra pelo usuário. Logo abaixo desta lista de pedidos, no canto inferior direito da tela, há um botão de retornar à loja, apresentado na cor cinza.
+
+## RGN018:
+ O sistema apresenta uma mensagem de erro quando o usuário seleciona um produto para ser comprado mas não possui a idade necessária. A mensagem desaparece em 5 segundos, seguido de um envio automático do usuário a tela inicial.
