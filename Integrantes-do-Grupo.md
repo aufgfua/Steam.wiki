@@ -1,4 +1,4 @@
-# Integrantes do Grupo que desenvolveu esse trabalho:
+## Integrantes do Grupo que desenvolveu esse trabalho:
 
 * Jessé Lucas Elias Ferreira
 * Augusto Falcão Flach
