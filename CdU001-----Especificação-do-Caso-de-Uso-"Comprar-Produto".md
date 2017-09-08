@@ -27,7 +27,7 @@ Tipo: Concreto
 ### A1. O usuário cancela a solicitação para compra de produto
 
 * A1.1. Em qualquer momento entre P5 e P8, o usuário cancela a solicitação de compra.
-* A1.2. O sistema requisita uma nova confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [IV007](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv007))
+* A1.2. O sistema requisita uma nova confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [MSG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg011), [IV007](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv007))
 * A1.3. O usuário confirma o cancelamento.
 * A1.5. O Caso de Uso se encerra.
 
