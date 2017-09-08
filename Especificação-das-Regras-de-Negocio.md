@@ -36,6 +36,9 @@
 
 ## RGN013.
  Após a confirmação do pagamento, o sistema envia uma notificação ao setor de venda (que organiza as chaves) para colocar o usuário na lista de recebimento da chave (ou do produto). 
+
+## RGN014.
+ Caso o produto selecionado pelo usuário seja destinado ao público adulto, o usuário deve inserir juntamente a senha, sua data de nascimento, autorizando desta forma o acesso ao conteúdo.
  
 ## RGN015.
  O sistema informa por meio da <[MSG015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg015)> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
