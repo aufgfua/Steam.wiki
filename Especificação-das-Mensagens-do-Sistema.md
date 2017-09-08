@@ -26,7 +26,7 @@ Erro na inserção dos dados pessoais. Por favor, preencha os dados novamente.
 
 ## MSG007.
  **Erro de Inserção do Cartão de Crédito**              
-Erro na inserção das informações do cartão de crédito. Por favor, preencha os dados novamente.
+Erro na inserção das informações do Usuário para a impressão do Boleto Bancário Por favor, preencha os dados novamente.
 
 ## MSG008.
  **Prazo Encerrado**              
