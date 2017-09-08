@@ -35,7 +35,7 @@
  O sistema submete os dados preenchidos manualmente pelo usuário à uma avaliação para validação dos dados. No campo de "CEP", o usuário deve inserir um CEP nacional válido (11 caracteres). No campo de "Bandeira do Cartão", o usuário deve possuir um cartão na bandeira Visa, MasterCard ou AmericanExpress. O campo de Email deve possuir dois campos, um para inserir primeiramente e outro para verificação do e-mail, o mesmo se aplica ao campo de senha. O cartão de crédito deve possuir na data de validade um ano que seja superior ou igual ao atual. O campo de nome inserido deve ser idêntico ao presente no cartão de crédito.
 
 ## RGN013.
- Após a confirmação da compra, o sistema envia uma notificação ao setor de venda (que organiza as chaves) para colocar o usuário na lista de recebimento da chave (ou do produto). Outra notificação é enviada ao email do usuário informando o status do pedido realizado. Os status de compra variam entre "Pagamento Não Realizado" e " Pagamento Feito com Sucesso". 
+ Após a confirmação do pagamento, o sistema envia uma notificação ao setor de venda (que organiza as chaves) para colocar o usuário na lista de recebimento da chave (ou do produto). 
  
 ## RGN015.
  O sistema informa por meio da <[MSG015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg015)> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
