@@ -49,14 +49,6 @@ Você está sendo encaminhado para o processo de compra da Steam...
  **Processando seu cancelamento...**              
 Retornando à página principal e cancelando seu pedido... Um momento...
 
-## MSG014.
- **Você pode se interessar por...**              
-<Lista de produtos do mesmo gênero do último produto pedido pelo usuário é mostrada>
-
-## MSG015.
- **Reenvio de dados...**              
-Os dados preenchidos serão guardados temporariamente até o LogOff.
-
 ## MSG016.
  **Dado preenchido invalidamente...**              
 O _nomeDoCampo_ preenchido é inválido! Insira sua senha de cadastro e tente novamente...
