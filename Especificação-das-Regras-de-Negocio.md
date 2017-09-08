@@ -44,7 +44,7 @@
  O sistema informa por meio da <[MSG015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg015)> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
 
 ## RGN016.
- O Sistema apresenta uma tela com as imagens dos últimos jogos lançados ainda não comprados, organizados por data de lançamento decrescente. Abaixo de cada imagem de login, estão disponíveis botões de nome "Compra" onde, ao serem acionados, iniciam o caso de uso de [Comprar um Produto](https://github.com/aufgfua/Steam/wiki/CdU001---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-um-Produto%22), objetivando a compra do produto escolhido.
+ O Sistema apresenta uma tela com as imagens dos últimos jogos lançados ainda não comprados, organizados por data de lançamento decrescente. Abaixo de cada imagem de login, estão disponíveis botões de nome "Compra" onde, ao serem acionados, iniciam o caso de uso de [Comprar um Produto](https://github.com/aufgfua/Steam/wiki/CdU001---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-Produto%22), objetivando a compra do produto escolhido.
 
  Na parte superior da tela, ainda a mesma onde o Sistema expõe últimos jogos lançados, estão disponíveis diversos botões de Dropdown.
 
