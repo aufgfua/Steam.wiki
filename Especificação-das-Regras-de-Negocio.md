@@ -96,12 +96,12 @@ O sistema pede a confirmação ao usuário junto com uma pergunta, alertando se 
 ## RGN024.
 Este estágio faz o papel de um "portão", isto é, o usuário só poderá visualizar a lista se obtiver acesso a esta parte. O sistema subdivide esta seção em duas etapas, no qual, uma é responsável por um formulário, onde o usuário deve informar o Nome Completo, Endereço, Cidade, Bairro, Cep, Número e por último, um complemento, em que, pode ser informado ou não, pois trata-se de um campo opcional, ou seja, pode ser informado ou não pelo usuário, depende da decisão do mesmo. Caso o usuário já tiver feito este formulário anteriormente, então, o usuário só precisará informar o login e a senha para visualizar o desejado. 
 
-## RNG025.
+## RGN025.
 Se o usuário não possuir dinheiro suficiente para a compra do produto desejado, o sistema informará que o usuário não possui dinheiro suficiente.
 
-## RNG026. 
+## RGN026. 
 Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
 
-## RNG028. 
+## RGN028. 
 Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
 
