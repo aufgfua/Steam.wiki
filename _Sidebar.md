@@ -9,6 +9,6 @@
 
 ## Especificação dos Casos de Uso
 
-* [CdU001 - Especificação do Caso de Uso "Comprar um Produto"](https://github.com/aufgfua/Steam/wiki/CdU001---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-um-Produto%22)
+* [CdU001 - Especificação do Caso de Uso "Comprar Produto"](https://github.com/aufgfua/Steam/wiki/CdU001---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-Produto%22)
 * [CdU002 - Especificação do Caso de Uso "Realizar Pagamento Pendente"](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22)
 
