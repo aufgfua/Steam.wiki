@@ -1,5 +1,6 @@
 # Documentação
 
+* [Página Inicial](https://github.com/aufgfua/Steam/wiki)
 * [Diagrama de Casos de Uso](https://github.com/aufgfua/Steam/wiki/Diagrama-de-Casos-de-Uso)
 * [Regras de Negócio](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio)
 * [Mensagens do Sistema](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema)
