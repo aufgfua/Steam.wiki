@@ -29,7 +29,7 @@
  O sistema apresenta as informações do produto e armazena o número de vezes que o usuário selecionou o produto, ao selecionar duas vezes ou mais, o produto é mostrado na página inicial do sistema fixamente durante 1 semana. Juntamente as informações, a <[MSG010](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg010)> é exibida ao Usuário caso o estoque disponível do produto seja 100 ou menos. Caso o estoque disponível do produto seja vasto (101 ou mais), nenhuma mensagem do sistema é exibida.
 
 ## RGN011.
- O sistema solicita uma confirmação de senha do usuário toda vez que uma compra é solicitada ou cancelada. O usuário pode errar 5 vezes consecutivas sua senha, o que causará bloqueio de acesso temporário. O bloqueio de acesso pode ser desfeito após confirmação de identidade do usuário realizado por e-mail.
+ O sistema solicita uma confirmação de senha do usuário toda vez que uma compra é solicitada ou cancelada. O usuário pode errar 5 vezes consecutivas sua senha, o que causará bloqueio de acesso temporário. O bloqueio de acesso pode ser desfeito após confirmação de identidade do usuário realizado por e-mail. Na tela, são exibidas duas caixas de formulário, uma pedindo a senha do Usuário e a outra a confirmação da senha.
 
 ## RGN012.
  O sistema submete os dados preenchidos manualmente pelo usuário à uma avaliação para validação dos dados. No campo de "CEP", o usuário deve inserir um CEP nacional válido (11 caracteres). No campo de "Bandeira do Cartão", o usuário deve possuir um cartão na bandeira Visa, MasterCard ou AmericanExpress. O campo de Email deve possuir dois campos, um para inserir primeiramente e outro para verificação do e-mail, o mesmo se aplica ao campo de senha. O cartão de crédito deve possuir na data de validade um ano que seja superior ou igual ao atual. O campo de nome inserido deve ser idêntico ao presente no cartão de crédito.
@@ -101,9 +101,6 @@ Se o usuário não possuir dinheiro suficiente para a compra do produto desejado
 
 ## RNG026. 
 Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
-
-## RNG027. 
-Para o usuário cancelar uma compra, ele deve inserir uma senha e confirma-la, pois só assim a compra do produto será cancelada. 
 
 ## RNG028. 
 Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
