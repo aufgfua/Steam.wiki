@@ -32,10 +32,6 @@ Tem certeza que deseja cancelar a compra do produto? [S / Enter] Sim [N] Não
  **Encaminhando para o setor de venda...**              
 Você está sendo encaminhado para o processo de compra da Steam...
 
-## MSG013.
- **Processando seu cancelamento...**              
-Retornando à página principal e cancelando seu pedido... Um momento...
-
 ## MSG015.
  **Dados Guardados**              
 Seus dados preenchidos serão guardados até que um logoff seja feito.
