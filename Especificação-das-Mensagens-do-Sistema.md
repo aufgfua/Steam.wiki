@@ -67,7 +67,3 @@ Senha do cartão inválida! Insira sua senha de usuário e preencha o campo nova
 ## MSG018.
  **Dinheiro Insuficiente**              
 O senhor não possui dinheiro suficiente para finalizar a compra.
-
-## MSG019.
- **Erro de preenchimento**              
-O senhor inseriu um campo incorretamente. Reenvio do formulário deve ser realizado.
