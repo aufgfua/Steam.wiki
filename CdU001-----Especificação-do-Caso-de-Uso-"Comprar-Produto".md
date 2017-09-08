@@ -17,8 +17,7 @@ Tipo: Concreto
 * P5. O usuário solicita a compra do produto selecionado.
 * P6. O sistema requisita uma confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [RGN014](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn014), [MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
 * P7. O usuário fornece seus dados para confirmação. ([FA001](#a1-o-usuário-declina-o-processo-de-compra))
-* P8. O sistema valida os dados informados pelo usuário. ([FE001]
-(#e1-o-usuário-não-pode-visualizar-o-produto), [FE002](#e2-o-usuário-tem-bloqueio-de-acesso-temporário-na-conta))
+* P8. O sistema valida os dados informados pelo usuário. ([FE001](#e1-o-usuário-não-pode-visualizar-o-produto), [FE002](#e2-o-usuário-tem-bloqueio-de-acesso-temporário-na-conta))
 * P9. O usuário solicita realização do pagamento <[REALIZAR PAGAMENTO PENDENTE](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22)>. ([MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
 * P10. O sistema atualiza a lista de pedidos realizados do usuário, informando o status da última compra feita. ([RGN013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn013), [IV005](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv005))
 * P11. O Caso de Uso se encerra.
