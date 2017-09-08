@@ -19,7 +19,7 @@ Tipo: Concreto
 * P7. O usuário fornece seus dados para confirmação. ([FA001](https://github.com/aufgfua/Steam/wiki/CdU001-----Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-Produto%22#a1-o-usu%C3%A1rio-cancela-a-solicita%C3%A7%C3%A3o-para-compra-de-produto))
 * P8. O sistema valida os dados informados pelo usuário. ([FE001](https://github.com/aufgfua/Steam/wiki/CdU001-----Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-Produto%22#e1-o-usu%C3%A1rio-n%C3%A3o-pode-visualizar-o-produto), [FE002](https://github.com/aufgfua/Steam/wiki/CdU001-----Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-Produto%22#e2-o-usu%C3%A1rio-tem-bloqueio-de-acesso-tempor%C3%A1rio-na-conta))
 * P9. O usuário solicita realização do pagamento <[REALIZAR PAGAMENTO PENDENTE](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22#caso-de-uso-realizar-pagamentos-pendentes)>. ([FA002](#a2-o-usuário-retorna-a-loja-após-pagamento-do-pedido), [MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
-* P10. O sistema atualiza a lista de pedidos realizados do usuário, informando o status da última compra feita. ([RGN013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn013), [IV005](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv005))
+* P10. O sistema atualiza a lista de pedidos realizados do usuário, informando o status da última compra feita. ([RGN013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn013), [IV008](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv008))
 * P11. O Caso de Uso se encerra.
 
 ## Fluxos Alternativos
