@@ -60,11 +60,11 @@ No de nome "Vídeos", estão disponíveis as opções de filtros de "Tipo" e "G�
 
  Cada opção dos botões de dropdown é um link de direcionamento para a página específica do mesmo.
 
-## RGN016.
+## RGN017.
  O sistema apresenta uma página informando brevemente uma sinopse do jogo. Em cima e à direita da TextLabel que fica a sinopse, há imagens mostrando screenshots de dentro do jogo, oferecendo ao usuário uma melhor ideia do que se passa durante gameplay. Abaixo da descrição está o botão de comprar e, abaixo deste, o preço do produto. O título do produto encontra-se abaixo da Label maior que mostra as imagens, no mesmo nível do botão comprar.
 
-## RGN017.
+## RGN018.
  O sistema abre uma página que divide-se em basicamente duas Labels. Na Label da esquerda há os detalhes do pagamento (preço total do pedido, escolha do número de parcelas possíveis), nome completo do usuário, a forma de pagamento (boleto bancário ou cartão de crédito) e o endereço (CEP) para recebimento da chave do produto. Na Label da direita, há uma lista contendo o nome dos produtos que foram selecionados para compra pelo usuário. Logo abaixo desta lista de pedidos, no canto inferior direito da tela, há um botão de retornar à loja, apresentado na cor cinza.
 
-## RGN018:
+## RGN019:
  O sistema apresenta uma mensagem de erro quando o usuário seleciona um produto para ser comprado mas não possui a idade necessária. A mensagem desaparece em 5 segundos, seguido de um envio automático do usuário a tela inicial.
