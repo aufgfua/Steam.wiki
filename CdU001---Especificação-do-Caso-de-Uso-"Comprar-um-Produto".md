@@ -10,17 +10,19 @@ Tipo: Abstrato
 
 ## Fluxo Principal de Eventos
 
-* P1. O usuário seleciona um produto disponível na loja Steam ([IV001](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv001)).
-* P2. O sistema apresenta as informações relacionadas ao produto selecionado. ([RGN010](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn010), [MSG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg011), [FA001](#a1-o-usuário-declina-o-processo-de-compra))
-* P3. O usuário solicita a compra do produto selecionado([IV003](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv003)).
-* P4. O sistema requisita uma confirmação do usuário. ([RNG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011),[MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
-* P5. O usuário fornece seus dados para confirmação. ([FE001](#e1-o-usuário-tem-bloqueio-de-acesso-temporário-na-conta), [IV006](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv006))
-* P6. O sistema apresenta os métodos de pagamento <[REALIZAR PAGAMENTO PENDENTE](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22)>. ([MSG013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg013))
-* P7. O usuário preenche o formulário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011),[FE002](#e2-erro-ao-preencher-dados-de-pagamento),[IV002](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv002))
-* P8. O sistema valida os dados do formulário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012))
-* P9. O usuário confirma a compra. ([FA001](#a1-o-usuário-declina-o-processo-de-compra), [FA002](#a2-o-usuário-seleciona-retornar-a-loja-após-confirmar-a-compra), [IV005](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv005))
-* P10. O sistema atualiza a lista de pedidos realizados do usuário, informando o status da última compra feita. ([RGN013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn013))
-* P11. O Caso de Uso encerra.
+* P1. O usuário solicita ver os produtos disponíveis na loja Steam.
+* P2. O Sistema exibe os produtos disponíveis para compra([IV001](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv001), [RGN016](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn016))
+* P3. O usuário seleciona o produto desejado.
+* P4. O sistema apresenta as informações relacionadas ao produto selecionado. ([RGN010](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn010), [MSG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg011), [FA001](#a1-o-usuário-declina-o-processo-de-compra), [IV003](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv003))
+* P5. O usuário solicita a compra do produto selecionado.
+* P6. O sistema requisita uma confirmação do usuário. ([RNG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011),[MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
+* P7. O usuário fornece seus dados para confirmação. ([FE001](#e1-o-usuário-tem-bloqueio-de-acesso-temporário-na-conta), [IV006](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv006))
+* P8. O sistema apresenta os métodos de pagamento <[REALIZAR PAGAMENTO PENDENTE](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22)>. ([MSG013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg013))
+* P9. O usuário preenche o formulário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011),[FE002](#e2-erro-ao-preencher-dados-de-pagamento),[IV002](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv002))
+* P10. O sistema valida os dados do formulário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012))
+* P11. O usuário confirma a compra. ([FA001](#a1-o-usuário-declina-o-processo-de-compra), [FA002](#a2-o-usuário-seleciona-retornar-a-loja-após-confirmar-a-compra), [IV005](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv005))
+* P12. O sistema atualiza a lista de pedidos realizados do usuário, informando o status da última compra feita. ([RGN013](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn013))
+* P13. O Caso de Uso encerra.
 
 ## Fluxos Alternativos de Eventos
 
