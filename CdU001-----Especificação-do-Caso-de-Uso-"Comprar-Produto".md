@@ -42,11 +42,11 @@ Tipo: Concreto
 
 ### E1. O usuário não pode visualizar o produto
 * E1.1. Em P8, o sistema identifica o usuário como de menor. ([RGN014](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn014))
-* E1.2. O sistema envia uma mensagem de erro. ([IV010](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv010), [MSG001](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg001))
+* E1.2. O sistema envia uma mensagem de erro. ([RGN019](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn019), [IV010](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv010), [MSG001](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg001))
 * E1.3. Retorna a P1.
 
 ### E2. O usuário tem bloqueio de acesso temporário na conta
 
 * E2.1. Em P8, o usuário insere erroneamente sua senha 5 vezes consecutivas.
-* E2.2. O sistema bloqueia temporariamente o acesso do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011))
+* E2.2. O sistema bloqueia temporariamente o acesso do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [RGN021](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn021), [IV009](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv009))
 * E2.3. O Caso de Uso se encerra.
