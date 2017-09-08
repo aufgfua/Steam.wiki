@@ -13,7 +13,7 @@ Tipo: Concreto
 * P1. O usuário solicita ver os produtos disponíveis na loja Steam.
 * P2. O sistema exibe os produtos disponíveis para compra. ([IV001](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv001), [RGN016](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn016))
 * P3. O usuário seleciona o produto desejado.
-* P4. O sistema apresenta as informações relacionadas ao produto selecionado. ([RGN010](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn010), [RGN017](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn017), [MSG011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg011), [IV003](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv003))
+* P4. O sistema apresenta as informações relacionadas ao produto selecionado. ([RGN010](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn010), [RGN017](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn017), [IV003](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv003))
 * P5. O usuário solicita a compra do produto selecionado.
 * P6. O sistema requisita uma confirmação do usuário. ([RGN011](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn011), [RGN014](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn014), [MSG012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg012))
 * P7. O usuário fornece seus dados para confirmação. ([FA001](#a1-o-usuário-declina-o-processo-de-compra))
