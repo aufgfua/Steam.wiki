@@ -14,7 +14,7 @@
  Este formulário deve possuir o CPF, agência bancária, número do cartão de crédito, a senha e o código do cartão junto com a sua sigla.  
 
 ## RGN006.
- O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. Já a transação deve ser paga através da moeda nacional brasileira, caso contrário, o Sistema notifica o usuário com a <[MSG006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg006)> alertando o erro.
+ O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. O pagamento deve ser efetuado por moeda brasileira (BRL ~ R$)
 
 ## RGN007.
  O sistema exibe o nome do produto junto com seu preço, a data em que o jogo estará disponível, a empresa desenvolvedora e publicadora.
@@ -102,12 +102,4 @@ Se o usuário não possuir dinheiro suficiente para a compra do produto desejado
 ## RNG026. 
 Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
 
-## RNG027.
-Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
-
-##RNG028.
-Para o usuário cancelar uma compra, ele deve inserir uma senha e confirma-la, pois só assim a compra do produto será cancelada. 
-
-##RNG029.
-Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
 
