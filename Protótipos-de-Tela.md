@@ -19,10 +19,7 @@ Detalhes
 ## IV005
 Confirmação
 ![Confirmacao](https://github.com/aufgfua/Steam/blob/master/Img/Confirmacao.png)
-
-## IV006
-Lista
-![Lista](https://github.com/aufgfua/Steam/blob/master/Img/Lista.png)
+https://github.com/aufgfua/Steam/raw/master/Img/CdU2/P2.png
 
 ## IV007
 Confirmar Senha
