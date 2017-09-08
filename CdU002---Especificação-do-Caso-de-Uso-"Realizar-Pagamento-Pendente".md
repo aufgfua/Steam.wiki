@@ -26,7 +26,7 @@ Tipo: Concreto
 ### A1. O Usuário solicita verificar o andamento de uma compra já realizada
 
 * A1.1 Em P3, o usuário seleciona um pedido com pagamento já realizado.
-* A1.2 O sistema exibe detalhes da compra. ([RGN007](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn007), [MSG004](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg004))
+* A1.2 O sistema exibe detalhes da compra. ([RGN007](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn007), [MSG004](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg004), [IV008](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv008))
 * A1.3 O Caso de Uso se encerra.
 
 ### A2. O Usuário solicita pagamento por Boleto Bancário
