@@ -51,10 +51,4 @@ Tipo: Concreto
 * E2.2 O sistema informa ao usuário mensagem de erro. ([MSG018](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg018))
 * E2.3 O Caso de Uso se encerra.
 
-### E3. Dados informados incorretamente
-
-* E3.1 Em P8, o usuário preenche um campo inválido.
-* E3.2 O sistema exibe mensagem de erro, informando o ocorrido. ([MSG019](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg019))
-* E3.3 Volta ao passo P7.
-
 
