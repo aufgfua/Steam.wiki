@@ -66,37 +66,37 @@ No de nome "Vídeos", estão disponíveis as opções de filtros de "Tipo" e "G�
 ## RGN018.
  O sistema abre uma página que divide-se em basicamente duas Labels. Na Label da esquerda há os detalhes do pagamento (preço total do pedido, escolha do número de parcelas possíveis), nome completo do usuário, a forma de pagamento (boleto bancário ou cartão de crédito) e o endereço (CEP) para recebimento da chave do produto. Na Label da direita, há uma lista contendo o nome dos produtos que foram selecionados para compra pelo usuário. Logo abaixo desta lista de pedidos, no canto inferior direito da tela, há um botão de retornar à loja, apresentado na cor cinza.
 
-## RGN019:
+## RGN019.
  O sistema apresenta uma mensagem de erro quando o usuário seleciona um produto para ser comprado mas não possui a idade necessária. A mensagem desaparece em 5 segundos, seguido de um envio automático do usuário a tela inicial.
 
-## RGN020
-O Sistema exibe uma tela com 4 caixas de texto preenchidas à esquerda, a imagem de capa do jogo à direita e um botão para prosseguir na parte inferior central da tela.
+## RGN020.
+ O Sistema exibe uma tela com 4 caixas de texto preenchidas à esquerda, a imagem de capa do jogo à direita e um botão para prosseguir na parte inferior central da tela.
 
-Nas caixas de texto são apresentados, respectivamente, o Nome do Jogo, Preço Total, Previsão de Entrega e Estado do Pagamento.
+ Nas caixas de texto são apresentados, respectivamente, o Nome do Jogo, Preço Total, Previsão de Entrega e Estado do Pagamento.
 
-Na caixa de texto do Preço Total, o valor deve ser mostrado em R$, a previsão de entrega deve ser em formato "DD/MM/YYYY" e o estado do pagamento poder ser ou "Em Aberto" ou "Finalizado"
+ Na caixa de texto do Preço Total, o valor deve ser mostrado em R$, a previsão de entrega deve ser em formato "DD/MM/YYYY" e o estado do pagamento poder ser ou "Em Aberto" ou "Finalizado"
 
-## RGN021
-O Sistema bloqueia o acesso à conta do Usuário, encaminhando e-mail de desbloqueio ao Usuário.
+## RGN021.
+ O Sistema bloqueia o acesso à conta do Usuário, encaminhando e-mail de desbloqueio ao Usuário.
 
-Na tela, é exibida uma mensagem que informa o Usuário do bloqueio e o avisa da necessidade da confirmação de sua identidade através do e-mail.
+ Na tela, é exibida uma mensagem que informa o Usuário do bloqueio e o avisa da necessidade da confirmação de sua identidade através do e-mail.
 
-A mensagem é dada em uma caixa de texto centralizada na tela. Abaixo do texto está localizado um botão para prosseguir com os passos do Caso de Uso em questão.
+ A mensagem é dada em uma caixa de texto centralizada na tela. Abaixo do texto está localizado um botão para prosseguir com os passos do Caso de Uso em questão.
 
-## RGN022
-Na tela, é exibida uma mensagem que informa o Usuário que ele errou sua senha enquanto a preenchia. 
+## RGN022.
+ Na tela, é exibida uma mensagem que informa o Usuário que ele errou sua senha enquanto a preenchia. 
 
-A mensagem é dada em forma de texto centralizado na tela. 
+ A mensagem é dada em forma de texto centralizado na tela. 
 
-Abaixo da mesma está localizado um botão para prosseguir entre os passos do Caso de Uso em questão.
+ Abaixo da mesma está localizado um botão para prosseguir entre os passos do Caso de Uso em questão.
 
-## RGN023 
+## RGN023.
 O sistema pede a confirmação ao usuário junto com uma pergunta, alertando se o usuário aceita os termos e privacidade do produto a ser comprado. Caso o usuário não confirmar, O usuário não poderá prosseguir com a compra.
 
-## RGN024
+## RGN024.
 Este estágio faz o papel de um "portão", isto é, o usuário só poderá visualizar a lista se obtiver acesso a esta parte. O sistema subdivide esta seção em duas etapas, no qual, uma é responsável por um formulário, onde o usuário deve informar o Nome Completo, Endereço, Cidade, Bairro, Cep, Número e por último, um complemento, em que, pode ser informado ou não, pois trata-se de um campo opcional, ou seja, pode ser informado ou não pelo usuário, depende da decisão do mesmo. Caso o usuário já tiver feito este formulário anteriormente, então, o usuário só precisará informar o login e a senha para visualizar o desejado. 
 
-## RNG025 
+## RNG025.
 Se o usuário não possuir dinheiro suficiente para a compra do produto desejado, o sistema informará que o usuário não possui dinheiro suficiente.
 
 ## RNG026. 
