@@ -1,7 +1,7 @@
 # Protótipos de Tela
 
 ## IV001
-Loja ([RGN016](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn016))
+Loja
 ![Loja](https://github.com/aufgfua/Steam/blob/master/Img/Loja.png)
 
 ## IV002
