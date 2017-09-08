@@ -28,3 +28,26 @@ Lista
 Confirmar Senha
 ![Confirmar](https://github.com/aufgfua/Steam/blob/master/Img/Confirmar.png)
 
+## IV008
+A1.2
+![A1.2](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/A1.2.png)
+
+## IV009
+E2.2
+![E2.2](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/E2.2.png)
+
+## IV010
+MSG001
+![MSG001](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/MSG001.png)
+
+## IV011
+MSG017
+![MSG017](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/MSG017.png)
+
+## IV012
+MSG018
+![MSG018](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/MSG018.png)
+
+## IV012
+P2
+![P2](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/P2.png)
