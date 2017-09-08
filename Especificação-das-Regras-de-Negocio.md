@@ -42,3 +42,14 @@
  
 ## RGN015.
  O sistema informa por meio da <[MSG015](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg015)> que as informações preenchidas pelo usuário serão temporariamente guardadas para otimizar o processo de compra quando o novo produto for adicionado ao carrinho de compras. As informações dos formulários são descartadas quando o usuário desconecta-se do sistema.
+
+## RGN016.
+O Sistema apresenta uma tela com as imagens dos últimos jogos lançados ainda não comprados, organizados por data de lançamento decrescente. Abaixo de cada imagem de login, estão disponíveis botões de nome "Compra" onde, ao serem acionados, iniciam o caso de uso de [Comprar um Produto](https://github.com/aufgfua/Steam/wiki/CdU001---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-um-Produto%22), objetivando a compra do produto escolhido.
+Na parte superior da tela, ainda a mesma onde o Sistema expõe últimos jogos lançados, estão disponíveis diversos botões de Dropdown.
+No Dropdown de nome "Sua Loja", estão disponíveis as opções de "Página Inicial da Loja", "Visualizados Recentemente" e "Recentemente Atualizados".
+No de nome "Jogos", estão disponíveis as opções de "Aventura", "Ação", "Casual", "Corridas" e "Esportes"
+No de nome "Software", estão disponíveis as opções de "Animação e Modelação", "Desenvolvimento de Jogos", "Produção de Vídeo" e "Produção de Áudio"
+No de nome "Hardware", estão disponíveis as opções de "HTC Vive", "Playstation Movie" e "XBox Microsoft Kinect"
+No de nome "Vídeos", estão disponíveis as opções de filtros de "Tipo" e "Gênero". Em "Tipo", estão disponíveis sub-opções de "Filmes", "Episódicos", "Documentários", "Tutorial" e "Gameplay". Em "Gênero", estão disponíveis sub-opções de "Ação", "Aventura", "Anime", "Comédia" e "Desenho"
+Notícias é um botão fixo que, ao ser clicado, abre uma aba descrevendo as ultimas atualizações da Steam e dos jogos disponibilizados pela mesma.
+Cada opção dos botões de dropdown é um link de direcionamento para a página específica do mesmo.
