@@ -34,7 +34,7 @@ Tipo: Concreto
 * A2.1. Em P5, o usuário seleciona o método de pagamento por "Boleto Bancário".
 * A2.2. O sistema exibe o formulário para ser preenchido. ([RGN008](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn008))
 * A2.3. O usuário fornece os dados pessoais.
-* A2.4. O sistema valida dados fornecidos e apresenta PDF do Boleto solicitado. ([RNG009](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn009))
+* A2.4. O sistema valida dados fornecidos e apresenta PDF do Boleto solicitado. ([RGN009](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn009))
 * A2.5. O Caso de Uso se encerra.
 
 ## Fluxos de Exceção
