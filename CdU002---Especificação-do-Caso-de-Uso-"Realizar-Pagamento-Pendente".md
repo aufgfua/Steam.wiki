@@ -49,7 +49,7 @@ Tipo: Concreto
 
 * E2.1. Em P9, a operadora do cartão do usuário informa insuficiência de dinheiro na conta.
 * E2.2. O sistema informa ao usuário mensagem de erro. ([MSG018](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg018),
-[IV012](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv012))
+[IV012](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv012), [RGN025](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn025))
 * E2.3. O Caso de Uso se encerra.
 
 
