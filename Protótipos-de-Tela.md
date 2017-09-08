@@ -29,8 +29,8 @@ Confirmar Senha
 ![Confirmar](https://github.com/aufgfua/Steam/blob/master/Img/Confirmar.png)
 
 ## IV008
-A1.2
-![A1.2](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/A1.2.png)
+Listar Pedidos Realizados
+![ListarPedidosRealizados](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/A1.2.png)
 
 ## IV009
 E2.2
