@@ -1,5 +1,8 @@
 # Mensagens do Sistema
 
+## MSG001.
+ **Lamentamos os seus pais**              
+Desculpe, mas você não possui permissão para ver o conteúdo.
 
 ## MSG002.
  **Preencha seus Dados**              
