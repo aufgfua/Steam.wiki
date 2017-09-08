@@ -17,7 +17,7 @@ Tipo: Concreto
 * P5. O usuário seleciona o método de pagamento por Cartão de Crédito. ([FA02](#a2-o-usuário-solicita-pagamento-por-boleto-bancário))
 * P6. O sistema exibe um formulário para ser preenchido pelo usuário. ([RGN004](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn004), [MSG002](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg002))
 * P7. O usuário preenche o formulário com as informações pessoais e do cartão.
-* P8. O sistema valida os dados do formulário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012), [FE03](#e03-dados-informados-incorretamente))
+* P8. O sistema valida os dados do formulário. ([RGN012](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn012))
 * P9. O sistema contata o sistema da operadora do cartão de crédito, passando os dados do cartão de crédito e o valor da transação, finalizando o pagamento. ([RGN006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn006), [FE01](#e01-dados-do-cartão-são-inválidos), [FE02](#e02-dinheiro-disponível-na-conta-do-usuário-não-é-suficiente), [MSG003](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg003))
 * P10. O Caso de Uso se encerra.
 
