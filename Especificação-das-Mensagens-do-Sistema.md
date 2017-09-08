@@ -49,6 +49,10 @@ Você está sendo encaminhado para o processo de compra da Steam...
  **Processando seu cancelamento...**              
 Retornando à página principal e cancelando seu pedido... Um momento...
 
+## MSG015.
+ **Dados Guardados**              
+Seus dados preenchidos serão guardados até que um logoff seja feito.
+
 ## MSG016.
  **Dado preenchido invalidamente...**              
 O _nomeDoCampo_ preenchido é inválido! Insira sua senha de cadastro e tente novamente...
