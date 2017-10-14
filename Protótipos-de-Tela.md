@@ -71,3 +71,11 @@ Mensagem do Sistema - Jogo Removido da Biblioteca com Sucesso
 ## IV018.
 Mensagem do Sistema - Jogo Adicionado na Biblioteca com Sucesso
 ![MSG005](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_20.png)
+
+## IV019.
+Lista de Jogos Catalogados
+![IV019](https://github.com/aufgfua/Steam/blob/master/Img/IV019%20-%20ListaJogos.png)
+
+## IV020.
+Mensagem do Sistema - Produto Selecionado Corretamente?
+![IV020](https://github.com/aufgfua/Steam/blob/master/Img/IV20%20-%20ProdCorreto.png)
