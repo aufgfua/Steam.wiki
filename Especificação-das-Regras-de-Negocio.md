@@ -13,6 +13,11 @@
 ## RGN004.
  Este formulário deve possuir o CPF, agência bancária, número do cartão de crédito, a senha e o código do cartão junto com a sua sigla.  
 
+## RGN005.
+
+ O sistema fornece o inventário de jogos adicionados pelo usuário, exibindo na lateral de cada produto um log contendo
+a data e hora, no qual, o produto fora adicionado, um "rating" do produto segundo avaliação pela comunidade, o gênero e o tipo do produto.
+
 ## RGN006.
  O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. O pagamento deve ser efetuado por moeda brasileira (BRL ~ R$)
 
@@ -93,12 +98,22 @@ No de nome "Vídeos", estão disponíveis as opções de filtros de "Tipo" e "G�
 ## RGN023.
 O sistema pede a confirmação ao usuário junto com uma pergunta, alertando se o usuário aceita os termos e privacidade do produto a ser comprado. Caso o usuário não confirmar, O usuário não poderá prosseguir com a compra.
 
+## RGN024.
+ 
+Ao solicitar a adição ou remoção de um produto ao inventário, uma confirmação básica é solicitada pelo sistema. A confirmação é uma pergunta de "Sim" ou "Não" para confirmação se o consumidor solicitou o produto correto.
+
 ## RGN025.
 Se o usuário não possuir dinheiro suficiente para a compra do produto desejado, o sistema informará que o usuário não possui dinheiro suficiente.
 
 ## RGN026. 
 Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
 
+## RGN027.
+A lista dos produtos mostrados (quando o usuário decide adicionar um novo jogo à sua lista de inventário) são adaptados conforme produtos previamente já adicionados pelo usuário. A lista de produtos mostrada é variada de usuário para usuário, a Steam compreende os diferentes gostos e produtos similares aos já adicionados pelo consumidor são exibidos com maior frequência.
+
 ## RGN028. 
 Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
+
+## RGN029.
+A escolha do produto é armazenada na Steam Database, contendo o gênero e o tipo do produto selecionado pelo consumidor para apresentar eventuais produtos similares ao mesmo. 
 
