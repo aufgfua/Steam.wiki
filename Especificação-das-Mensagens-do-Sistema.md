@@ -16,6 +16,14 @@ Seu pagamento foi aprovado com sucesso.
  **Detalhes da Compra**              
 Detalhes da compra abaixo.
 
+## MSG005. 
+**Encaminhando o pedido**
+Atualizando lista de desejos...
+
+## MSG006.
+**Você clicou em um link externo!**
+Cuidado lá fora, forasteiro.
+
 ## MSG007.
  **Erro de Inserção do Cartão de Crédito**              
 Erro na inserção das informações do Usuário para a impressão do Boleto Bancário Por favor, preencha os dados novamente.
@@ -43,3 +51,21 @@ Senha do cartão inválida! Insira sua senha de usuário e preencha o campo nova
 ## MSG018.
  **Dinheiro Insuficiente**              
 O senhor não possui dinheiro suficiente para finalizar a compra.
+
+## MSG019.
+**Jogo Removido**
+O jogo foi removido do seu inventário com sucesso.
+
+## MSG020.
+**Jogo Adicionado**
+O jogo foi adicionado no seu inventário com sucesso.
+
+## MSG021.
+**Jogo já adicionado**
+O jogo já está presente na sua biblioteca.
+
+## MSG022.
+**Jogo já removido**
+O jogo já não está presente na biblioteca. Por favor, atualize a página do seu inventário.
+
+
