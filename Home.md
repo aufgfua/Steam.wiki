@@ -12,7 +12,7 @@
 
 * [CdU001 - Especificação do Caso de Uso "Comprar Produto"](https://github.com/aufgfua/Steam/wiki/CdU001-----Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Comprar-Produto%22)
 * [CdU002 - Especificação do Caso de Uso "Realizar Pagamento Pendente"](https://github.com/aufgfua/Steam/wiki/CdU002---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Realizar-Pagamento-Pendente%22)
-* [CdU003 - Especificação do Caso de Uso "Gerenciar inventário de jogos"](https://github.com/aufgfua/Steam/wiki/CdU003---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Gerenciar-invent%C3%A1rio-de-jogos%22)
+* [CdU003 - Especificação do Caso de Uso "Gerenciar Inventário de Jogos"](https://github.com/aufgfua/Steam/wiki/CdU003---Especifica%C3%A7%C3%A3o-do-Caso-de-Uso-%22Gerenciar-Invent%C3%A1rio-de-Jogos%22)
 
 ## Desenvolvedores do Projeto
 
