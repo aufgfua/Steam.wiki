@@ -15,7 +15,7 @@ Tipo: Concreto
 * P3. O usuário solicita adicionar um jogo ao inventário.
 * P4. O sistema fornece uma lista dos jogos catalogados. (RGN027, IV013~)
 * P5. O usuário seleciona um jogo.
-* P6. O sistema requisita uma confirmação do usuário. (RGN024, [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005)), IV015~)
+* P6. O sistema requisita uma confirmação do usuário. (RGN024, [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005), IV015~)
 * P7. O usuário confirma a solicitação.
 * P8. O sistema adiciona o produto à lista de inventário. (RGN029, [MSG020](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg020))
 * P9. O Caso de uso se encerra.
