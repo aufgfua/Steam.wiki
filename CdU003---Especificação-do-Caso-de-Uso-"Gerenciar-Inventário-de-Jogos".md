@@ -11,11 +11,11 @@ Tipo: Concreto
 ## Fluxo Principal de Eventos
 
 * P1. O usuário solicita gerenciar seu inventário de jogos.
-* P2. O sistema exibe o inventário. ([RGN005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn005), IV014)
+* P2. O sistema exibe o inventário. ([RGN005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn005), [IV014](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv014))
 * P3. O usuário solicita adicionar um jogo ao inventário.
 * P4. O sistema fornece uma lista dos jogos catalogados. ([RGN027](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn027), [IV013](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv013))
 * P5. O usuário seleciona um jogo.
-* P6. O sistema requisita uma confirmação do usuário. ([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005), IV015~)
+* P6. O sistema requisita uma confirmação do usuário. ([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005), [IV015](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv015))
 * P7. O usuário confirma a solicitação.
 * P8. O sistema adiciona o produto à lista de inventário. ([RGN029](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn029), [MSG020](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg020))
 * P9. O Caso de uso se encerra.
@@ -27,14 +27,14 @@ Tipo: Concreto
 * A1.1. Em P2, o usuário solicita acessar o site oficial do jogo.
 * A1.2. O sistema notifica o usuário que está saindo do domínio do site, requisitando uma confirmação do usuário. ([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg006))
 * A1.3. O usuário confirma a ação.
-* A1.4. O sistema redireciona usuário para o site oficial. (IV016~)
+* A1.4. O sistema redireciona usuário para o site oficial. ([IV016](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv016))
 * A1.5. O Caso de Uso se encerra.
 
 ### A2. O usuário deseja remover um jogo do inventário
 
 * A2.1. Após P1, o usuário solicita remover um jogo do inventário.
 * A2.2. O sistema informa uma notificação, requisitando uma confirmação do usuário.
-([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005), IV017~)
+([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005), [IV017](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv017))
 * A2.3. O usuário confirma a ação.
 * A2.4. O sistema retira o jogo do inventário. ([MSG019](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg019))
 * A2.5. O Caso de Uso se encerra.
