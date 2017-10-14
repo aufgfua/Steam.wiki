@@ -13,7 +13,7 @@ Tipo: Concreto
 * P1. O usuário solicita gerenciar seu inventário de jogos.
 * P2. O sistema exibe o inventário. ([RGN005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn005), IV014)
 * P3. O usuário solicita adicionar um jogo ao inventário.
-* P4. O sistema fornece uma lista dos jogos catalogados. ([RGN027](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn027), IV013~)
+* P4. O sistema fornece uma lista dos jogos catalogados. ([RGN027](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn027), [IV013](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv013))
 * P5. O usuário seleciona um jogo.
 * P6. O sistema requisita uma confirmação do usuário. ([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005), IV015~)
 * P7. O usuário confirma a solicitação.
