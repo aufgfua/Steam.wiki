@@ -51,3 +51,27 @@ MSG018
 ## IV013
 P2
 ![P2](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/P2.png)
+
+## IV014
+Biblioteca
+![Biblioteca](https://github.com/aufgfua/Steam/blob/master/Img/Biblioteca%20de%20Jogos.png)
+
+## IV015
+MSG005
+![MSG005](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_05.png)
+
+## IV016
+MSG006
+![MSG006](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_06.png)
+
+## IV017
+MSG019
+![MSG005](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_19.png)
+
+## IV018
+MSG020
+![MSG005](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_20.png)
+
+## IV019
+MSG021
+![MSG021](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_21.png)
