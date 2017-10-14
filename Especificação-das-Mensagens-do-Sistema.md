@@ -17,11 +17,11 @@ Seu pagamento foi aprovado com sucesso.
 Detalhes da compra abaixo.
 
 ## MSG005. 
-**Encaminhando o pedido**
+ **Encaminhando o pedido**
 Atualizando lista de desejos...
 
 ## MSG006.
-**Você clicou em um link externo!**
+ **Você clicou em um link externo!**
 Cuidado lá fora, forasteiro.
 
 ## MSG007.
