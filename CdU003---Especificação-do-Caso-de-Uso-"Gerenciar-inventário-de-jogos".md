@@ -8,7 +8,7 @@ Resumo: Este caso de uso acompanha os passos realizados pelo sistema mediante à
 
 Tipo: Concreto
 
-FLUXO PRINCIPAL
+## Fluxo Principal de Eventos
 
 * P1. O usuário solicita gerenciar seu inventário de jogos.
 * P2. O sistema exibe o inventário. (RGN005, IV014)
@@ -20,16 +20,18 @@ FLUXO PRINCIPAL
 * P8. O sistema adiciona o produto à lista de inventário. (RGN029)
 * P9. O Caso de uso se encerra.
 
-FLUXO ALTERNATIVO
+## Fluxos Alternativos de Eventos
 
-* A1. O usuário deseja acessar o site de um jogo 
+### A1. O usuário deseja acessar o site de um jogo 
+
 * A1.1. Em P2, o usuário solicita acessar o site oficial do jogo.
 * A1.2. O sistema notifica o usuário que está saindo do domínio do site, requisitando uma confirmação do usuário. (RGN024, MSG006)
 * A1.3. O usuário confirma a ação.
 * A1.4. O sistema redireciona usuário para o site oficial. (IV016~)
 * A1.5. O Caso de Uso se encerra.
 
-* A2. O usuário deseja remover um jogo do inventário
+### A2. O usuário deseja remover um jogo do inventário
+
 * A2.1. Após P1, o usuário solicita remover um jogo do inventário.
 * A2.2. O sistema informa uma notificação, requisitando uma confirmação do usuário. (RGN024, MSG005, IV017~)
 * A2.3. O usuário confirma a ação.
@@ -37,14 +39,16 @@ FLUXO ALTERNATIVO
 * A2.5. O Caso de Uso se encerra.
 
 
-FLUXO DE EXCEÇÃO
+## Fluxos de Exceção
 
-* E1. Adicionar um jogo que já pertence ao inventário
+### E1. Adicionar um jogo que já pertence ao inventário
+
 * E1.1. Após P2, o usuário solicita adicionar um jogo que já se encontra no inventário.
 * E1.2. O sistema informa que o jogo já está no inventário. (MSG021)
 * E1.3. O Caso de Uso se encerra.
 
-* E2. Remover um jogo que não está mais no inventário
+### E2. Remover um jogo que não está mais no inventário
+
 * E2.1. Após P2, o usuário solicita remover um jogo que não se encontra mais no inventário.
 * E2.2. O sistema informa que o jogo não se encontra mais no inventário. (MSG022)
 * E2.3. O Caso de Uso se encerra.
