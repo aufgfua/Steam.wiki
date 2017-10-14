@@ -5,73 +5,69 @@ Loja
 ![Loja](https://github.com/aufgfua/Steam/blob/master/Img/Loja.png)
 
 ## IV002.
-Pagamento
+Métodos de Pagamento
 ![Pagamento](https://github.com/aufgfua/Steam/blob/master/Img/Pagamento.png)
 
 ## IV003.
-Painel
+Painel de Produto
 ![Painel](https://github.com/aufgfua/Steam/blob/master/Img/Painel.png)
 
 ## IV004.
-Detalhes
+Detalhes de Compra
 ![Detalhes](https://github.com/aufgfua/Steam/blob/master/Img/Detalhes.png)
 
 ## IV005.
-Confirmação
+Confirmação de Compra
 ![Confirmacao](https://github.com/aufgfua/Steam/blob/master/Img/Confirmacao.png)
 
 ## IV006.
-Lista de Pedidos
-![Lista de Pedidos](https://github.com/aufgfua/Steam/raw/master/Img/CdU2/P2.png)
+Mensagem do Sistema - Este jogo já foi adicionado na Biblioteca previamente
+![Mensagem do Sistema](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_21.png)
 
 ## IV007.
-Confirmar Senha
+Prosseguir mediante Confirmação de Senha
 ![Confirmar](https://github.com/aufgfua/Steam/blob/master/Img/Confirmar.png)
 
 ## IV008.
-Listar Pedidos Realizados
-![ListarPedidosRealizados](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/A1.2.png)
+Detalhes de Compra - Pedidos Realizados
+![Pedidos Realizados](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/A1.2.png)
 
 ## IV009.
-E2.2
+Bloqueio de Conta
 ![E2.2](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/E2.2.png)
 
 ## IV010.
-MSG001
+Mensagem do Sistema - Sem Permissão para Visualização de Conteúdo
 ![MSG001](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/MSG001.png)
 
 ## IV011.
-MSG017
+Mensagem do Sistema - Senha do cartão inválida
 ![MSG017](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/MSG017.png)
 
 ## IV012.
-MSG018
+Mensagem do Sistema - Sem saldo suficiente
 ![MSG018](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/MSG018.png)
 
 ## IV013.
-P2
+Lista de Pedidos Pendentes
 ![P2](https://github.com/aufgfua/Steam/blob/master/Img/CdU2/P2.png)
 
 ## IV014.
-Biblioteca
+Inventário de Jogos
 ![Biblioteca](https://github.com/aufgfua/Steam/blob/master/Img/Biblioteca%20de%20Jogos.png)
 
 ## IV015.
-MSG005
+Mensagem do Sistema - Lista de Desejos Atualizada
 ![MSG005](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_05.png)
 
 ## IV016.
-MSG006
+Mensagem do Sistema - Aviso de Click Externo
 ![MSG006](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_06.png)
 
 ## IV017.
-MSG019
+Mensagem do Sistema - Jogo Removido da Biblioteca com Sucesso
 ![MSG005](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_19.png)
 
 ## IV018.
-MSG020
+Mensagem do Sistema - Jogo Adicionado na Biblioteca com Sucesso
 ![MSG005](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_20.png)
-
-## IV019.
-MSG021
-![MSG021](https://github.com/aufgfua/Steam/blob/master/Img/Mensagem_21.png)
