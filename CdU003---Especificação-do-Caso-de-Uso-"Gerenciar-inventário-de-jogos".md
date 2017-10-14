@@ -15,9 +15,9 @@ Tipo: Concreto
 * P3. O usuário solicita adicionar um jogo ao inventário.
 * P4. O sistema fornece uma lista dos jogos catalogados. (RGN027, IV013~)
 * P5. O usuário seleciona um jogo.
-* P6. O sistema requisita uma confirmação do usuário. (RGN024, MSG005, IV015~)
+* P6. O sistema requisita uma confirmação do usuário. (RGN024, [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005)), IV015~)
 * P7. O usuário confirma a solicitação.
-* P8. O sistema adiciona o produto à lista de inventário. (RGN029)
+* P8. O sistema adiciona o produto à lista de inventário. (RGN029, [MSG020](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg020))
 * P9. O Caso de uso se encerra.
 
 ## Fluxos Alternativos de Eventos
@@ -25,7 +25,7 @@ Tipo: Concreto
 ### A1. O usuário deseja acessar o site de um jogo 
 
 * A1.1. Em P2, o usuário solicita acessar o site oficial do jogo.
-* A1.2. O sistema notifica o usuário que está saindo do domínio do site, requisitando uma confirmação do usuário. (RGN024, MSG006)
+* A1.2. O sistema notifica o usuário que está saindo do domínio do site, requisitando uma confirmação do usuário. (RGN024, [MSG006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg006))
 * A1.3. O usuário confirma a ação.
 * A1.4. O sistema redireciona usuário para o site oficial. (IV016~)
 * A1.5. O Caso de Uso se encerra.
@@ -33,9 +33,9 @@ Tipo: Concreto
 ### A2. O usuário deseja remover um jogo do inventário
 
 * A2.1. Após P1, o usuário solicita remover um jogo do inventário.
-* A2.2. O sistema informa uma notificação, requisitando uma confirmação do usuário. (RGN024, MSG005, IV017~)
+* A2.2. O sistema informa uma notificação, requisitando uma confirmação do usuário. (RGN024,  [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005)), IV017~)
 * A2.3. O usuário confirma a ação.
-* A2.4. O sistema retira o jogo do inventário. (MSG019)
+* A2.4. O sistema retira o jogo do inventário. ([MSG019](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg019))
 * A2.5. O Caso de Uso se encerra.
 
 
@@ -44,11 +44,11 @@ Tipo: Concreto
 ### E1. Adicionar um jogo que já pertence ao inventário
 
 * E1.1. Após P2, o usuário solicita adicionar um jogo que já se encontra no inventário.
-* E1.2. O sistema informa que o jogo já está no inventário. (MSG021)
+* E1.2. O sistema informa que o jogo já está no inventário. ([MSG021](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg021))
 * E1.3. O Caso de Uso se encerra.
 
 ### E2. Remover um jogo que não está mais no inventário
 
 * E2.1. Após P2, o usuário solicita remover um jogo que não se encontra mais no inventário.
-* E2.2. O sistema informa que o jogo não se encontra mais no inventário. (MSG022)
+* E2.2. O sistema informa que o jogo não se encontra mais no inventário. ([MSG022](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg022))
 * E2.3. O Caso de Uso se encerra.
