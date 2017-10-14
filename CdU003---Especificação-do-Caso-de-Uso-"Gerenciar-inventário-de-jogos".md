@@ -34,7 +34,7 @@ Tipo: Concreto
 
 * A2.1. Após P1, o usuário solicita remover um jogo do inventário.
 * A2.2. O sistema informa uma notificação, requisitando uma confirmação do usuário.
-([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005)), IV017~)
+([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG005](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg005), IV017~)
 * A2.3. O usuário confirma a ação.
 * A2.4. O sistema retira o jogo do inventário. ([MSG019](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg019))
 * A2.5. O Caso de Uso se encerra.
