@@ -1,4 +1,5 @@
-Caso de Uso Gerenciar Inventário de Jogos
+# Caso de Uso Gerenciar Inventário de Jogos
+
 Atores Primários: Usuário
 Atores Secundários: Não possui
 Resumo: Este caso de uso acompanha os passos realizados pelo sistema mediante à solicitação do usuário de alterar sua lista de jogos preferidos. A alteração na lista ocorre pela adição ou remoção de jogos catalogados pelo sistema Steam.
