@@ -53,19 +53,19 @@ Senha do cartão inválida! Insira sua senha de usuário e preencha o campo nova
 O senhor não possui dinheiro suficiente para finalizar a compra.
 
 ## MSG019.
-**Jogo Removido**
+ **Jogo Removido**              
 O jogo foi removido do seu inventário com sucesso.
 
 ## MSG020.
-**Jogo Adicionado**
+ **Jogo Adicionado**              
 O jogo foi adicionado no seu inventário com sucesso.
 
 ## MSG021.
-**Jogo já adicionado**
+ **Jogo já adicionado**              
 O jogo já está presente na sua biblioteca.
 
 ## MSG022.
-**Jogo já removido**
+ **Jogo já removido**              
 O jogo já não está presente na biblioteca. Por favor, atualize a página do seu inventário.
 
 
