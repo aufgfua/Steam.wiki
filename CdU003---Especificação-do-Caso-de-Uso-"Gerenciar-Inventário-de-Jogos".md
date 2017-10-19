@@ -42,9 +42,9 @@ Tipo: Concreto
 ### A3. Usuário deseja avaliar um Jogo
 
 * A3.1. Após P8, o usuário solicita dar uma nota ao jogo.
-* A3.2. O sistema envia um formulário para o usuário avaliar o jogo desejado.
+* A3.2. O sistema envia um formulário para o usuário avaliar o jogo desejado.([RGN030](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn030))
 * A3.3. O usuário preenche todos os dados.
-* A3.4. O Sistema pede uma confirmação da nota dada.
+* A3.4. O Sistema pede uma confirmação da nota dada.([RGN031](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn031), [MSG023](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg023))
 * A3.5. O usuário confirma.
 * A3.6. O caso de uso se encerra. 
 
