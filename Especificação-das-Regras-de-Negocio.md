@@ -16,7 +16,7 @@
 ## RGN005.
 
  O sistema fornece o inventário de jogos adicionados pelo usuário, exibindo na lateral de cada produto um log contendo
-a data e hora, no qual, o produto fora adicionado, um "rating" do produto segundo avaliação pela comunidade, o gênero e o tipo do produto.
+a data e hora, no qual, o produto fora adicionado, um "rating" do produto segundo avaliação pela comunidade, o gênero e o tipo do produto. No canto direito aparecerá uma breve introdução do funcionamento do jogo. O usuário deverá clicar em um jogo e apertar o botão "adicionar" que se localiza no canto inferior esquerdo.
 
 ## RGN006.
  O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. O pagamento deve ser efetuado por moeda brasileira (BRL ~ R$)
