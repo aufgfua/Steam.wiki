@@ -15,8 +15,7 @@
 
 ## RGN005.
 
- O sistema fornece o inventário de jogos adicionados pelo usuário, exibindo na lateral de cada produto um log contendo
-a data e hora, no qual, o produto fora adicionado, um "rating" do produto segundo avaliação pela comunidade, o gênero e o tipo do produto. No canto direito aparecerá uma breve introdução do funcionamento do jogo. O usuário deverá clicar em um jogo e apertar o botão "adicionar" que se localiza no canto inferior esquerdo.
+ O sistema deverá apresentar todos os seus jogos. Esta lista de jogos se localiza no canto esquerdo, e, após isso, poderá adicionar ao inventário. O botão “adicionar” se localiza no canto esquerdo inferior. Também será oferecida a opção “Instalar” para instalar o jogo no seu computador. 
 
 ## RGN006.
  O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. O pagamento deve ser efetuado por moeda brasileira (BRL ~ R$)
@@ -109,7 +108,7 @@ Se o usuário não possuir dinheiro suficiente para a compra do produto desejado
 Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
 
 ## RGN027.
-A lista dos produtos mostrados (quando o usuário decide adicionar um novo jogo à sua lista de inventário) são adaptados conforme produtos previamente já adicionados pelo usuário. A lista de produtos mostrada é variada de usuário para usuário, a Steam compreende os diferentes gostos e produtos similares aos já adicionados pelo consumidor são exibidos com maior frequência.
+Neste momento, deverá aparecer uma lista de jogos disponíveis para o usuário adicionar no seu inventário, entretanto, a Steam é uma plataforma que também fornece outros softwares como Photoshop, por exemplo. A Steam também fornece alguns hardwares. Por isso, é requisitado que, o sistema apresente opções para o usuário escolher entre Jogos ou outros softwares e outra opção entre Softwares e Hardwares. 
 
 ## RGN028. 
 Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
