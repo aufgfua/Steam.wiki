@@ -39,6 +39,14 @@ Tipo: Concreto
 * A2.4. O sistema retira o jogo do inventário. ([MSG019](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg019), [IV017](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv017))
 * A2.5. O Caso de Uso se encerra.
 
+### A3. Usuário deseja avaliar um Jogo
+
+* A3.1. Após P8, o usuário solicita dar uma nota ao jogo.
+* A3.2. O sistema envia um formulário para o usuário avaliar o jogo desejado.
+* A3.3. O usuário preenche todos os dados.
+* A3.4. O Sistema pede uma confirmação da nota dada.
+* A3.5. O usuário confirma.
+* A3.6. O caso de uso se encerra. 
 
 ## Fluxos de Exceção
 
