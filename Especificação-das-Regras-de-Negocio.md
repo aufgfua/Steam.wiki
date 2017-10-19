@@ -116,3 +116,8 @@ Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os p
 ## RGN029.
 A escolha do produto é armazenada na Steam Database, contendo o gênero e o tipo do produto selecionado pelo consumidor para apresentar eventuais produtos similares ao mesmo. 
 
+## RGN030.
+O usuário deverá preencher todos os campos do formulário. Este formulário deverá conter o nome do jogo, o nome do jogador e a nota da avaliação. A avaliação deverá ser feita através de uma nota com no mínimo zero estrelas e no máximo cinco estrelas. Zero estrelas correspondem à nota, “MUITO RUIM” e cinco estrelas correspondem à nota “MUITO BOA".
+
+## RGN031.
+Depois de o usuário avaliar o jogo, o sistema solicitará ao usuário para confirmar o envio da nota que foi digitada no formulário. 
