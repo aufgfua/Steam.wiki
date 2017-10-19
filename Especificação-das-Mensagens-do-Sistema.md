@@ -68,4 +68,9 @@ O jogo já está presente na sua biblioteca.
  **Jogo já removido**              
 O jogo já não está presente na biblioteca. Por favor, atualize a página do seu inventário.
 
+## MSG023.
+ **Confirmação da nota**              
+Você enviará esta nota, você tem certeza disto?
+
+
 
