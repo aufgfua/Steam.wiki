@@ -2,19 +2,19 @@
 
 
 ## Tela Steam
-![Tela da Steam](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/visualizar_funcoes.png)
+![Tela da Steam](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/visualizar_funcoes3.png)
 
 ## Comprar Produto
-![Comprar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/comprar_produto2.png)
+![Comprar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/comprar_produto3.png)
 
 ## Gerenciar Inventário
-![Gerenciar Inventário](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/gerenciar_inventario.png)
+![Gerenciar Inventário](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/gerenciar_inventario3.png)
 
 ## Finalizar Compra
-![Finalizar Compra](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/finalizar_compra.png)
+![Finalizar Compra](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/finalizar_compra3.png)
 
 ## Adicionar Produto
-![Adicionar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/adicionar_produto2.png)
+![Adicionar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/adicionar_produto3.png)
 
 ## Remover Produto
-![Remover Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/remover_produto2.png)
+![Remover Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/remover_produto3.png)
