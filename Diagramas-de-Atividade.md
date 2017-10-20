@@ -8,7 +8,7 @@
 ![Comprar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/comprar_produto2.png)
 
 ## Gerenciar Inventário
-![Gerenciar Inventário](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/gerenciar_inventario2.png)
+![Gerenciar Inventário](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/gerenciar_inventario.png)
 
 ## Finalizar Compra
 ![Finalizar Compra](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/finalizar_compra.png)
