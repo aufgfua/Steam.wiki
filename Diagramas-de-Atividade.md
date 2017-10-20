@@ -2,7 +2,7 @@
 
 
 ## Tela Steam
-![Tela Steam](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/tela_steam.png)
+![Tela da Steam](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/visualizar_funcoes.png)
 
 ## Comprar Produto
 ![Comprar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/comprar_produto.png)
@@ -10,8 +10,8 @@
 ## Gerenciar Inventário
 ![Gerenciar Inventário](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/gerenciar_inventario2.png)
 
-## Solicitar WishList
-![Solicitar WishList](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/solicitar_wishlist.png)
+## Finalizar Compra
+![Finalizar Compra](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/finalizar_compra.png)
 
 ## Adicionar Produto
 ![Adicionar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/adicionar_produto.png)
