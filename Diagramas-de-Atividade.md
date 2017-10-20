@@ -14,7 +14,7 @@
 ![Finalizar Compra](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/finalizar_compra3.png)
 
 ## Adicionar Produto
-![Adicionar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/adicionar_produto3.png)
+![Adicionar Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/adicionar_produto4.png)
 
 ## Remover Produto
 ![Remover Produto](https://github.com/aufgfua/Steam/blob/master/Img/Atividade/remover_produto3.png)
