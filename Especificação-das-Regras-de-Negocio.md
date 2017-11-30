@@ -53,7 +53,7 @@
 
  No Dropdown de nome "Sua Loja", estão disponíveis as opções de "Página Inicial da Loja", "Visualizados Recentemente" e "Recentemente Atualizados".
 
- No de nome "Jogos", estão disponíveis as opções de "Aventura", "Ação", "Casual", "Corridas" e "Esportes"
+ No de nome "Jogos", estão disponíveis as opções de "Aventura", "Ação", "Casual", "Corridas" e "Esportes".
 No de nome "Software", estão disponíveis as opções de "Animação e Modelação", "Desenvolvimento de Jogos", "Produção de Vídeo" e "Produção de Áudio".
 
  No de nome "Hardware", estão disponíveis as opções de "HTC Vive", "Playstation Movie" e "XBox Microsoft Kinect"
@@ -94,29 +94,28 @@ No de nome "Vídeos", estão disponíveis as opções de filtros de "Tipo" e "G�
  Abaixo da mesma está localizado um botão para prosseguir entre os passos do Caso de Uso em questão.
 
 ## RGN023.
-O sistema pede a confirmação ao usuário junto com uma pergunta, alertando se o usuário aceita os termos e privacidade do produto a ser comprado. Caso o usuário não confirmar, O usuário não poderá prosseguir com a compra.
+ O sistema pede a confirmação ao usuário junto com uma pergunta, alertando se o usuário aceita os termos e privacidade do produto a ser comprado. Caso o usuário não confirmar, O usuário não poderá prosseguir com a compra.
 
 ## RGN024.
- 
-Ao solicitar a adição ou remoção de um produto ao inventário, uma confirmação básica é solicitada pelo sistema. A confirmação é uma pergunta de "Sim" ou "Não" para confirmação se o consumidor solicitou o produto correto.
+ Ao solicitar a adição ou remoção de um produto ao inventário, uma confirmação básica é solicitada pelo sistema. A confirmação é uma pergunta de "Sim" ou "Não" para confirmação se o consumidor solicitou o produto correto.
 
 ## RGN025.
-Se o usuário não possuir dinheiro suficiente para a compra do produto desejado, o sistema informará que o usuário não possui dinheiro suficiente.
+ Se o usuário não possuir dinheiro suficiente para a compra do produto desejado, o sistema informará que o usuário não possui dinheiro suficiente.
 
 ## RGN026. 
-Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
+ Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
 
 ## RGN027.
-Neste momento, deverá aparecer uma lista de jogos disponíveis para o usuário adicionar no seu inventário, entretanto, a Steam é uma plataforma que também fornece outros softwares como Photoshop, por exemplo. A Steam também fornece alguns hardwares. Por isso, é requisitado que, o sistema apresente opções para o usuário escolher entre Jogos ou outros softwares e outra opção entre Softwares e Hardwares. 
+ A tela inicial da lista de produtos catalogados está setado para a exibição de "Jogos". Mas há também a opção para alternar de "Jogos" para "Vídeos" e, em "Hardware" para "Software". 
 
 ## RGN028. 
-Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
+ Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
 
 ## RGN029.
-A escolha do produto é armazenada na Steam Database, contendo o gênero e o tipo do produto selecionado pelo consumidor para apresentar eventuais produtos similares ao mesmo. 
+ A escolha do produto é armazenada na Steam Database, contendo o gênero e o tipo do produto selecionado pelo consumidor para apresentar eventuais produtos similares ao mesmo. 
 
 ## RGN030.
-O usuário deverá preencher todos os campos do formulário. Este formulário deverá conter o nome do jogo, o nome do jogador e a nota da avaliação. A avaliação deverá ser feita através de uma nota com no mínimo zero estrelas e no máximo cinco estrelas. Zero estrelas correspondem à nota, “MUITO RUIM” e cinco estrelas correspondem à nota “MUITO BOA".
+ O formulário de avaliação contem o nome do jogo, o nome do jogador e a nota da avaliação. A avaliação é feita através de uma nota que vai de zero estrelas ao máximo de cinco estrelas. Zero estrelas é igual a “MUITO RUIM” e, por sua vez, cinco estrelas correspondem a “MUITO BOM".
 
 ## RGN031.
-Depois de o usuário avaliar o jogo, o sistema solicitará ao usuário para confirmar o envio da nota que foi digitada no formulário. 
+ Depois de o usuário avaliar o jogo, o sistema solicitará ao usuário para confirmar o envio da nota que foi digitada no formulário. 
