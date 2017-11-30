@@ -1,4 +1,4 @@
-# Protótipos de Tela
+# Protótipos de Tela [*Observação no fim da página*]
 
 ## IV001.
 Loja
@@ -79,3 +79,5 @@ Lista de Jogos Catalogados
 ## IV020.
 Mensagem do Sistema - Produto Selecionado Corretamente?
 ![IV020](https://github.com/aufgfua/Steam/blob/master/Img/IV20%20-%20ProdCorreto.png)
+
+[Observação] -> Os protótipos de tela apresentados seguem fielmente o sistema original da Steam. De uma forma mais simplificada sem a apresentação de popups na tela (do próprio sistema apresentando promoções relâmpago) e menos poluída, para que se tenha uma experiência mais próxima à realidade, troca-se apenas as boxes por imagens de produtos relacionados a pesquisa.
