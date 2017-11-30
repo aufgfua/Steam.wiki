@@ -14,8 +14,7 @@
  Este formulário deve possuir o CPF, agência bancária, número do cartão de crédito, a senha e o código do cartão junto com a sua sigla.  
 
 ## RGN005.
-
- O sistema deverá apresentar todos os seus jogos. Esta lista de jogos se localiza no canto esquerdo, e, após isso, poderá adicionar ao inventário. O botão “adicionar” se localiza no canto esquerdo inferior. Também será oferecida a opção “Instalar” para instalar o jogo no seu computador. 
+ O sistema apresenta uma lista com os jogos já adicionados pelo usuário ao inventário. A lista encontra-se na esquerda da tela. Abaixo, ancorado na Bottom Navigation do site, há as opções de "Adicionar Jogo" e "Remover Jogo", sob a opção de "Adicionar Jogo", o usuário pode escolher adicionar um jogo steam ou não steam. Há também a opção de "Instalar o Jogo" quando o usuário seleciona um jogo em seu inventário.
 
 ## RGN006.
  O sistema fornece os dados do cartão de crédito e o valor da transação para finalizar o pagamento. Os dados do cartão são: número, senha, código de segurança e sigla. O pagamento deve ser efetuado por moeda brasileira (BRL ~ R$)
