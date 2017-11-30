@@ -22,13 +22,15 @@ Tipo: Concreto
 
 ## Fluxos Alternativos de Eventos
 
-### A1. O usuário deseja acessar o site de um jogo 
+### A1. O usuário deseja adicionar um jogo não catalogado
 
-* A1.1. Em P2, o usuário solicita acessar o site oficial do jogo.
-* A1.2. O sistema notifica o usuário que está saindo do domínio do site, requisitando uma confirmação do usuário. ([RGN024](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn024), [MSG006](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg006), [IV016](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv016))
-* A1.3. O usuário confirma a ação.
-* A1.4. O sistema redireciona usuário para o site oficial.
-* A1.5. O Caso de Uso se encerra.
+* A1.1. Após P8, o usuário solicita adicionar mais um jogo ao seu inventário.
+* A1.2. O sistema exibe as opções para adição de jogo. ([RGN005](https://github.com/aufgfua/Steam/wiki/Especificação-das-Regras-de-Negocio#rgn005), [IV014](https://github.com/aufgfua/Steam/wiki/Protótipos-de-Tela#iv014), )
+* A1.3. O usuário solicita adicionar um jogo não catalogado.
+* A1.4. O sistema informa a opção escolhida do usuário. ([IV016](https://github.com/aufgfua/Steam/wiki/Protótipos-de-Tela#iv016))
+* A1.5. O usuário adiciona o produto não catalogado ao seu inventário Steam.
+* A1.6. O sistema informa que o produto fora adicionado com êxito. ([MSG020](https://github.com/aufgfua/Steam/wiki/Especificação-das-Mensagens-do-Sistema#msg020), [IV018](https://github.com/aufgfua/Steam/wiki/Protótipos-de-Tela#iv018))
+* A1.7. O Caso de Uso se encerra.
 
 ### A2. O usuário deseja remover um jogo do inventário
 
@@ -38,15 +40,6 @@ Tipo: Concreto
 * A2.3. O usuário confirma a ação.
 * A2.4. O sistema retira o jogo do inventário. ([MSG019](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg019), [IV017](https://github.com/aufgfua/Steam/wiki/Prot%C3%B3tipos-de-Tela#iv017))
 * A2.5. O Caso de Uso se encerra.
-
-### A3. Usuário deseja avaliar um Jogo
-
-* A3.1. Após P8, o usuário solicita dar uma nota ao jogo.
-* A3.2. O sistema envia um formulário para o usuário avaliar o jogo desejado.([RGN030](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn030))
-* A3.3. O usuário preenche todos os dados.
-* A3.4. O Sistema pede uma confirmação da nota dada.([RGN031](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio#rgn031), [MSG023](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema#msg023))
-* A3.5. O usuário confirma.
-* A3.6. O caso de uso se encerra. 
 
 ## Fluxos de Exceção
 
