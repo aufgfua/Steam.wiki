@@ -2,6 +2,7 @@
 
 * [Página Inicial](https://github.com/aufgfua/Steam/wiki)
 * [Diagramas de Atividade](https://github.com/aufgfua/Steam/wiki/Diagramas-de-Atividade)
+* [Diagramas de Máquina de Estados](https://github.com/aufgfua/Steam/wiki/Diagrama-de-M%C3%A1quina-de-Estados)
 * [Diagrama de Casos de Uso](https://github.com/aufgfua/Steam/wiki/Diagrama-de-Casos-de-Uso)
 * [Regras de Negócio](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Regras-de-Negocio)
 * [Mensagens do Sistema](https://github.com/aufgfua/Steam/wiki/Especifica%C3%A7%C3%A3o-das-Mensagens-do-Sistema)
