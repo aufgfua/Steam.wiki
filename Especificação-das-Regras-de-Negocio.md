@@ -106,7 +106,7 @@ No de nome "Vídeos", estão disponíveis as opções de filtros de "Tipo" e "G�
  Esta tela se exemplifica em o usuário fazer sua escolha de pagamento, onde as opções são: pagar por boleto bancário ou por cartão de crédito. Caso o usuário queira pagar por boleto, ele necessita informar seu nome completo, CPF e data de nascimento. Se o usuário escolher pagar por cartão de crédito, ele deve informar o número de cartão, a agência junto com seu dígito, o código de segurança e o número de parcelas.  
 
 ## RGN027.
- A tela inicial da lista de produtos catalogados está setado para a exibição de "Jogos". Mas há também a opção para alternar de "Jogos" para "Vídeos" e, em "Hardware" para "Software". 
+ A tela inicial da lista de produtos catalogados está setado para a exibição de "Jogos". Mas há também a opção para alternar de "Jogos" para "Vídeos" e, em "Hardware" para "Software". As caixas de dimensões 100x100 são populadas de acordo com as caixas de pesquisa do usuário, em caso de Jogos as caixas são preenchidas com jogos, em vídeos as caixas são preenchidos com os vídeos melhor avaliados pela comunidade. Já em Software e em Hardware são apresentados os programas / material eletrônico, placas, monitor, equipamentos periféricos etc. afiliadas com a plataforma Steam.
 
 ## RGN028. 
  Ao finalizar a compra, o sistema exibe uma tela informando a lista de todos os produtos comprados
