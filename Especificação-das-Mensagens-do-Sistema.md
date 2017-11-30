@@ -21,8 +21,7 @@ Detalhes da compra abaixo.
 Atualizando lista de desejos...
 
 ## MSG006.
- **Você clicou em um link externo!**              
-Cuidado lá fora, forasteiro.
+ 
 
 ## MSG007.
  **Erro de Inserção do Cartão de Crédito**              
